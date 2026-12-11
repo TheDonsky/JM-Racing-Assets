@@ -70,10 +70,10 @@
 		"Layer[0]": 1,
 		"Name[0]": "BoxCollider",
 		"ReferenceId[0]": {
-			"Word[0]": 0,
-			"Word[1]": 0,
-			"Word[2]": 0,
-			"Word[3]": 0
+			"Word[0]": 2989810793695328689,
+			"Word[1]": 480080919435403384,
+			"Word[2]": 8725481964135889756,
+			"Word[3]": 5676817386673487786
 		},
 		"Size[0]": [
 			1.0,
@@ -145,9 +145,9 @@
 		"Enabled[0]": true,
 		"Name[0]": "TestCar",
 		"Position[0]": [
-			4.315302781776609e-09,
-			0.02500000037252903,
-			5.144241788120995e-16
+			4.403431574928618e-08,
+			0.3581872284412384,
+			5.249299496327183e-15
 		],
 		"Rotation[0]": [
 			0.0,
@@ -449,6 +449,160 @@
 			"Word[3]": 6645127751277396818
 		}
 	},
+	"Component[33]": {
+		"Enabled[0]": true,
+		"Name[0]": "Gate",
+		"Position[0]": [
+			22.640737533569336,
+			-2.4697503704373958e-06,
+			60.4838752746582
+		],
+		"Rotation[0]": [
+			0.0,
+			0.0,
+			0.0
+		],
+		"Scale[0]": [
+			1.0,
+			1.0,
+			1.0
+		]
+	},
+	"Component[34]": {
+		"Enabled[0]": true,
+		"Name[0]": "PoleA",
+		"Position[0]": [
+			-4.0,
+			0.0,
+			0.0
+		],
+		"Rotation[0]": [
+			0.0,
+			0.0,
+			0.0
+		],
+		"Scale[0]": [
+			1.0,
+			1.0,
+			1.0
+		]
+	},
+	"Component[35]": {
+		"Enabled[0]": true,
+		"Name[0]": "Column",
+		"Position[0]": [
+			0.0,
+			2.0,
+			0.0
+		],
+		"Rotation[0]": [
+			90.0,
+			0.0,
+			0.0
+		],
+		"Scale[0]": [
+			0.10000000149011612,
+			0.10000000149011612,
+			4.0
+		]
+	},
+	"Component[36]": {
+		"Cast Shadows[0]": true,
+		"ComponentFieldSublist[0]": {
+			"Boundary Offset[0]": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"Boundary Thickness[0]": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"Has Max On-Screen Size[0]": false,
+			"Min On-Screen Size[0]": 0.0,
+			"ReferenceId[0]": {
+				"Word[0]": 0,
+				"Word[1]": 0,
+				"Word[2]": 0,
+				"Word[3]": 0
+			}
+		},
+		"Enabled[0]": true,
+		"Geometry Type[0]": 0,
+		"Instanced[0]": true,
+		"Layer[0]": 0,
+		"Name[0]": "MeshRenderer",
+		"ReferenceId[0]": {
+			"Word[0]": 551530271964618490,
+			"Word[1]": 4083490549531726372,
+			"Word[2]": -1608521260534961102,
+			"Word[3]": -1015014361078007912
+		},
+		"ReferenceId[1]": {
+			"Word[0]": 6457349934087075929,
+			"Word[1]": 8979713237475174830,
+			"Word[2]": 4055825557025659673,
+			"Word[3]": 4397898001025078032
+		},
+		"Static[0]": false
+	},
+	"Component[37]": {
+		"Enabled[0]": true,
+		"Name[0]": "Door",
+		"Position[0]": [
+			0.0,
+			2.0,
+			0.0
+		],
+		"Rotation[0]": [
+			0.0,
+			0.0,
+			0.0
+		],
+		"Scale[0]": [
+			1.0,
+			1.0,
+			1.0
+		]
+	},
+	"Component[38]": {
+		"Angular Velocity[0]": [
+			0.0,
+			0.0,
+			0.0
+		],
+		"Enable CCD[0]": true,
+		"Enabled[0]": true,
+		"Kinematic[0]": false,
+		"Lock[0]": 47,
+		"Mass[0]": 512.0,
+		"Name[0]": "Rigidbody",
+		"Velocity[0]": [
+			0.0,
+			0.0,
+			0.0
+		]
+	},
+	"Component[39]": {
+		"Enabled[0]": true,
+		"Name[0]": "Offset",
+		"Position[0]": [
+			2.0,
+			0.0,
+			0.0
+		],
+		"Rotation[0]": [
+			0.0,
+			0.0,
+			0.0
+		],
+		"Scale[0]": [
+			4.0,
+			3.799999952316284,
+			0.05000000074505806
+		]
+	},
 	"Component[3]": {
 		"Ambient Light Amount[0]": 0.25,
 		"Bleeding Reduction[0]": 0.125,
@@ -492,6 +646,259 @@
 		"Shadow Resolution[0]": 1024,
 		"Shadow Softness[0]": 0.5
 	},
+	"Component[40]": {
+		"Cast Shadows[0]": true,
+		"ComponentFieldSublist[0]": {
+			"Boundary Offset[0]": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"Boundary Thickness[0]": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"Has Max On-Screen Size[0]": false,
+			"Min On-Screen Size[0]": 0.0,
+			"ReferenceId[0]": {
+				"Word[0]": 0,
+				"Word[1]": 0,
+				"Word[2]": 0,
+				"Word[3]": 0
+			}
+		},
+		"Enabled[0]": true,
+		"Geometry Type[0]": 0,
+		"Instanced[0]": true,
+		"Layer[0]": 0,
+		"Name[0]": "MeshRenderer",
+		"ReferenceId[0]": {
+			"Word[0]": 261803093624518717,
+			"Word[1]": -3096385672813244592,
+			"Word[2]": 5133521462723329183,
+			"Word[3]": -7175491678230488500
+		},
+		"ReferenceId[1]": {
+			"Word[0]": -5011150053154015604,
+			"Word[1]": -6574779125496551356,
+			"Word[2]": 7172365749990999124,
+			"Word[3]": -6591280096674090407
+		},
+		"Static[0]": false
+	},
+	"Component[41]": {
+		"Enabled[0]": true,
+		"Is Static[0]": false,
+		"Is Trigger[0]": false,
+		"Layer[0]": 0,
+		"Name[0]": "BoxCollider",
+		"ReferenceId[0]": {
+			"Word[0]": 0,
+			"Word[1]": 0,
+			"Word[2]": 0,
+			"Word[3]": 0
+		},
+		"Size[0]": [
+			1.0,
+			1.0,
+			1.0
+		]
+	},
+	"Component[42]": {
+		"Enabled[0]": true,
+		"Name[0]": "SideA",
+		"Position[0]": [
+			-4.5,
+			0.4000000059604645,
+			0.0
+		],
+		"Rotation[0]": [
+			0.0,
+			0.0,
+			0.0
+		],
+		"Scale[0]": [
+			0.800000011920929,
+			0.800000011920929,
+			8.0
+		]
+	},
+	"Component[43]": {
+		"Cast Shadows[0]": true,
+		"ComponentFieldSublist[0]": {
+			"Boundary Offset[0]": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"Boundary Thickness[0]": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"Has Max On-Screen Size[0]": false,
+			"Min On-Screen Size[0]": 0.0,
+			"ReferenceId[0]": {
+				"Word[0]": 0,
+				"Word[1]": 0,
+				"Word[2]": 0,
+				"Word[3]": 0
+			}
+		},
+		"Enabled[0]": true,
+		"Geometry Type[0]": 0,
+		"Instanced[0]": true,
+		"Layer[0]": 0,
+		"Name[0]": "MeshRenderer",
+		"ReferenceId[0]": {
+			"Word[0]": 261803093624518717,
+			"Word[1]": -3096385672813244592,
+			"Word[2]": 5133521462723329183,
+			"Word[3]": -7175491678230488500
+		},
+		"ReferenceId[1]": {
+			"Word[0]": 6457349934087075929,
+			"Word[1]": 8979713237475174830,
+			"Word[2]": 4055825557025659673,
+			"Word[3]": 4397898001025078032
+		},
+		"Static[0]": false
+	},
+	"Component[44]": {
+		"Enabled[0]": true,
+		"Is Static[0]": false,
+		"Is Trigger[0]": false,
+		"Layer[0]": 0,
+		"Name[0]": "BoxCollider",
+		"ReferenceId[0]": {
+			"Word[0]": 0,
+			"Word[1]": 0,
+			"Word[2]": 0,
+			"Word[3]": 0
+		},
+		"Size[0]": [
+			1.0,
+			1.0,
+			1.0
+		]
+	},
+	"Component[45]": {
+		"Enabled[0]": true,
+		"Name[0]": "PoleB",
+		"Position[0]": [
+			4.0,
+			0.0,
+			0.0
+		],
+		"Rotation[0]": [
+			0.0,
+			180.0,
+			0.0
+		],
+		"Scale[0]": [
+			1.0,
+			1.0,
+			1.0
+		]
+	},
+	"Component[46]": {
+		"Enabled[0]": true,
+		"Name[0]": "Column",
+		"Position[0]": [
+			0.0,
+			2.0,
+			0.0
+		],
+		"Rotation[0]": [
+			90.0,
+			0.0,
+			0.0
+		],
+		"Scale[0]": [
+			0.10000000149011612,
+			0.10000000149011612,
+			4.0
+		]
+	},
+	"Component[47]": {
+		"Cast Shadows[0]": true,
+		"ComponentFieldSublist[0]": {
+			"Boundary Offset[0]": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"Boundary Thickness[0]": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"Has Max On-Screen Size[0]": false,
+			"Min On-Screen Size[0]": 0.0,
+			"ReferenceId[0]": {
+				"Word[0]": 0,
+				"Word[1]": 0,
+				"Word[2]": 0,
+				"Word[3]": 0
+			}
+		},
+		"Enabled[0]": true,
+		"Geometry Type[0]": 0,
+		"Instanced[0]": true,
+		"Layer[0]": 0,
+		"Name[0]": "MeshRenderer",
+		"ReferenceId[0]": {
+			"Word[0]": 551530271964618490,
+			"Word[1]": 4083490549531726372,
+			"Word[2]": -1608521260534961102,
+			"Word[3]": -1015014361078007912
+		},
+		"ReferenceId[1]": {
+			"Word[0]": -5011150053154015604,
+			"Word[1]": -6574779125496551356,
+			"Word[2]": 7172365749990999124,
+			"Word[3]": -6591280096674090407
+		},
+		"Static[0]": false
+	},
+	"Component[48]": {
+		"Enabled[0]": true,
+		"Name[0]": "Door",
+		"Position[0]": [
+			0.0,
+			2.0,
+			0.0
+		],
+		"Rotation[0]": [
+			0.0,
+			0.0,
+			0.0
+		],
+		"Scale[0]": [
+			1.0,
+			1.0,
+			1.0
+		]
+	},
+	"Component[49]": {
+		"Angular Velocity[0]": [
+			0.0,
+			0.0,
+			0.0
+		],
+		"Enable CCD[0]": true,
+		"Enabled[0]": true,
+		"Kinematic[0]": false,
+		"Lock[0]": 47,
+		"Mass[0]": 512.0,
+		"Name[0]": "Rigidbody",
+		"Velocity[0]": [
+			0.0,
+			0.0,
+			0.0
+		]
+	},
 	"Component[4]": {
 		"Color[0]": [
 			1.0,
@@ -513,6 +920,162 @@
 			"Word[2]": 0,
 			"Word[3]": 0
 		}
+	},
+	"Component[50]": {
+		"Enabled[0]": true,
+		"Name[0]": "Offset",
+		"Position[0]": [
+			2.0,
+			0.0,
+			0.0
+		],
+		"Rotation[0]": [
+			0.0,
+			0.0,
+			0.0
+		],
+		"Scale[0]": [
+			4.0,
+			3.799999952316284,
+			0.05000000074505806
+		]
+	},
+	"Component[51]": {
+		"Cast Shadows[0]": true,
+		"ComponentFieldSublist[0]": {
+			"Boundary Offset[0]": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"Boundary Thickness[0]": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"Has Max On-Screen Size[0]": false,
+			"Min On-Screen Size[0]": 0.0,
+			"ReferenceId[0]": {
+				"Word[0]": 0,
+				"Word[1]": 0,
+				"Word[2]": 0,
+				"Word[3]": 0
+			}
+		},
+		"Enabled[0]": true,
+		"Geometry Type[0]": 0,
+		"Instanced[0]": true,
+		"Layer[0]": 0,
+		"Name[0]": "MeshRenderer",
+		"ReferenceId[0]": {
+			"Word[0]": 261803093624518717,
+			"Word[1]": -3096385672813244592,
+			"Word[2]": 5133521462723329183,
+			"Word[3]": -7175491678230488500
+		},
+		"ReferenceId[1]": {
+			"Word[0]": 6457349934087075929,
+			"Word[1]": 8979713237475174830,
+			"Word[2]": 4055825557025659673,
+			"Word[3]": 4397898001025078032
+		},
+		"Static[0]": false
+	},
+	"Component[52]": {
+		"Enabled[0]": true,
+		"Is Static[0]": false,
+		"Is Trigger[0]": false,
+		"Layer[0]": 0,
+		"Name[0]": "BoxCollider",
+		"ReferenceId[0]": {
+			"Word[0]": 0,
+			"Word[1]": 0,
+			"Word[2]": 0,
+			"Word[3]": 0
+		},
+		"Size[0]": [
+			1.0,
+			1.0,
+			1.0
+		]
+	},
+	"Component[53]": {
+		"Enabled[0]": true,
+		"Name[0]": "SideB",
+		"Position[0]": [
+			4.5,
+			0.4000000059604645,
+			0.0
+		],
+		"Rotation[0]": [
+			0.0,
+			0.0,
+			0.0
+		],
+		"Scale[0]": [
+			0.800000011920929,
+			0.800000011920929,
+			8.0
+		]
+	},
+	"Component[54]": {
+		"Cast Shadows[0]": true,
+		"ComponentFieldSublist[0]": {
+			"Boundary Offset[0]": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"Boundary Thickness[0]": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"Has Max On-Screen Size[0]": false,
+			"Min On-Screen Size[0]": 0.0,
+			"ReferenceId[0]": {
+				"Word[0]": 0,
+				"Word[1]": 0,
+				"Word[2]": 0,
+				"Word[3]": 0
+			}
+		},
+		"Enabled[0]": true,
+		"Geometry Type[0]": 0,
+		"Instanced[0]": true,
+		"Layer[0]": 0,
+		"Name[0]": "MeshRenderer",
+		"ReferenceId[0]": {
+			"Word[0]": 261803093624518717,
+			"Word[1]": -3096385672813244592,
+			"Word[2]": 5133521462723329183,
+			"Word[3]": -7175491678230488500
+		},
+		"ReferenceId[1]": {
+			"Word[0]": -5011150053154015604,
+			"Word[1]": -6574779125496551356,
+			"Word[2]": 7172365749990999124,
+			"Word[3]": -6591280096674090407
+		},
+		"Static[0]": false
+	},
+	"Component[55]": {
+		"Enabled[0]": true,
+		"Is Static[0]": false,
+		"Is Trigger[0]": false,
+		"Layer[0]": 0,
+		"Name[0]": "BoxCollider",
+		"ReferenceId[0]": {
+			"Word[0]": 0,
+			"Word[1]": 0,
+			"Word[2]": 0,
+			"Word[3]": 0
+		},
+		"Size[0]": [
+			1.0,
+			1.0,
+			1.0
+		]
 	},
 	"Component[5]": {
 		"Clear If Null[0]": true,
@@ -578,7 +1141,7 @@
 		]
 	},
 	"Node[0]": {
-		"Child Count[0]": 8,
+		"Child Count[0]": 9,
 		"Node[0]": {
 			"Child Count[0]": 2,
 			"Node[0]": {
@@ -707,15 +1270,113 @@
 			},
 			"Type[0]": "Jimara::Component"
 		},
+		"Node[8]": {
+			"Child Count[0]": 4,
+			"Node[0]": {
+				"Child Count[0]": 2,
+				"Node[0]": {
+					"Child Count[0]": 1,
+					"Node[0]": {
+						"Child Count[0]": 0,
+						"Type[0]": "Jimara::MeshRenderer"
+					},
+					"Type[0]": "Jimara::Transform"
+				},
+				"Node[1]": {
+					"Child Count[0]": 1,
+					"Node[0]": {
+						"Child Count[0]": 1,
+						"Node[0]": {
+							"Child Count[0]": 2,
+							"Node[0]": {
+								"Child Count[0]": 0,
+								"Type[0]": "Jimara::MeshRenderer"
+							},
+							"Node[1]": {
+								"Child Count[0]": 0,
+								"Type[0]": "Jimara::BoxCollider"
+							},
+							"Type[0]": "Jimara::Transform"
+						},
+						"Type[0]": "Jimara::Rigidbody"
+					},
+					"Type[0]": "Jimara::Transform"
+				},
+				"Type[0]": "Jimara::Transform"
+			},
+			"Node[1]": {
+				"Child Count[0]": 2,
+				"Node[0]": {
+					"Child Count[0]": 0,
+					"Type[0]": "Jimara::MeshRenderer"
+				},
+				"Node[1]": {
+					"Child Count[0]": 0,
+					"Type[0]": "Jimara::BoxCollider"
+				},
+				"Type[0]": "Jimara::Transform"
+			},
+			"Node[2]": {
+				"Child Count[0]": 2,
+				"Node[0]": {
+					"Child Count[0]": 1,
+					"Node[0]": {
+						"Child Count[0]": 0,
+						"Type[0]": "Jimara::MeshRenderer"
+					},
+					"Type[0]": "Jimara::Transform"
+				},
+				"Node[1]": {
+					"Child Count[0]": 1,
+					"Node[0]": {
+						"Child Count[0]": 1,
+						"Node[0]": {
+							"Child Count[0]": 2,
+							"Node[0]": {
+								"Child Count[0]": 0,
+								"Type[0]": "Jimara::MeshRenderer"
+							},
+							"Node[1]": {
+								"Child Count[0]": 0,
+								"Type[0]": "Jimara::BoxCollider"
+							},
+							"Type[0]": "Jimara::Transform"
+						},
+						"Type[0]": "Jimara::Rigidbody"
+					},
+					"Type[0]": "Jimara::Transform"
+				},
+				"Type[0]": "Jimara::Transform"
+			},
+			"Node[3]": {
+				"Child Count[0]": 2,
+				"Node[0]": {
+					"Child Count[0]": 0,
+					"Type[0]": "Jimara::MeshRenderer"
+				},
+				"Node[1]": {
+					"Child Count[0]": 0,
+					"Type[0]": "Jimara::BoxCollider"
+				},
+				"Type[0]": "Jimara::Transform"
+			},
+			"Type[0]": "Jimara::Transform"
+		},
 		"Type[0]": "Jimara::Component"
 	},
 	"Resources[0]": {
-		"Count[0]": 9,
+		"Count[0]": 11,
 		"ResourceId[0]": {
 			"Word[0]": -2285089232362018794,
 			"Word[1]": 1887678755197004542,
 			"Word[2]": 1492819644665529629,
 			"Word[3]": 5190592013006759090
+		},
+		"ResourceId[10]": {
+			"Word[0]": 551530271964618490,
+			"Word[1]": 4083490549531726372,
+			"Word[2]": -1608521260534961102,
+			"Word[3]": -1015014361078007912
 		},
 		"ResourceId[1]": {
 			"Word[0]": 1140326477509608018,
@@ -730,36 +1391,42 @@
 			"Word[3]": 7845508624925294528
 		},
 		"ResourceId[3]": {
+			"Word[0]": 2989810793695328689,
+			"Word[1]": 480080919435403384,
+			"Word[2]": 8725481964135889756,
+			"Word[3]": 5676817386673487786
+		},
+		"ResourceId[4]": {
 			"Word[0]": -5011150053154015604,
 			"Word[1]": -6574779125496551356,
 			"Word[2]": 7172365749990999124,
 			"Word[3]": -6591280096674090407
 		},
-		"ResourceId[4]": {
+		"ResourceId[5]": {
 			"Word[0]": -2148000204732402489,
 			"Word[1]": 4797320186322908672,
 			"Word[2]": -1511639867596577817,
 			"Word[3]": -7958604408067519527
 		},
-		"ResourceId[5]": {
+		"ResourceId[6]": {
 			"Word[0]": -3605828690141978964,
 			"Word[1]": 2047917984378938946,
 			"Word[2]": -9096088701468341644,
 			"Word[3]": -5803109294629494609
 		},
-		"ResourceId[6]": {
+		"ResourceId[7]": {
 			"Word[0]": 261803093624518717,
 			"Word[1]": -3096385672813244592,
 			"Word[2]": 5133521462723329183,
 			"Word[3]": -7175491678230488500
 		},
-		"ResourceId[7]": {
+		"ResourceId[8]": {
 			"Word[0]": 6457349934087075929,
 			"Word[1]": 8979713237475174830,
 			"Word[2]": 4055825557025659673,
 			"Word[3]": 4397898001025078032
 		},
-		"ResourceId[8]": {
+		"ResourceId[9]": {
 			"Word[0]": 8549520416939272349,
 			"Word[1]": -4285636652599820537,
 			"Word[2]": -6374520123050693877,
