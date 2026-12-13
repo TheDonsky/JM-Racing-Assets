@@ -1,0 +1,10 @@
+{
+	"Shader[0]": "Jimara/Data/Materials/PBR/Jimara_PBR_ColorShader",
+	"albedo[0]": [
+		0.03261806070804596,
+		0.05034387484192848,
+		0.1504424810409546
+	],
+	"metalness[0]": 0.0,
+	"roughness[0]": 0.0
+}
