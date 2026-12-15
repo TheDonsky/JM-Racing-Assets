@@ -1273,18 +1273,18 @@
 			"ComponentFieldSublist[0]": {
 				"ComponentFieldSublist[0]": {
 					"Flags[0]": 0,
-					"NextHandle[0]": -0.716733455657959,
+					"NextHandle[0]": -0.8757159113883972,
 					"Value[0]": 1.0
 				},
-				"Time[0]": 0.0
+				"Time[0]": 8.0
 			},
 			"ComponentFieldSublist[1]": {
 				"ComponentFieldSublist[0]": {
 					"Flags[0]": 0,
 					"NextHandle[0]": 0.0,
-					"Value[0]": 0.10000000149011612
+					"Value[0]": 0.0
 				},
-				"Time[0]": 64.0
+				"Time[0]": 128.0
 			},
 			"KeyFrame Count[0]": 2
 		},
@@ -1300,18 +1300,26 @@
 			"ComponentFieldSublist[1]": {
 				"ComponentFieldSublist[0]": {
 					"Flags[0]": 0,
-					"NextHandle[0]": 0.0,
-					"Value[0]": 5.0
+					"NextHandle[0]": -0.6934817433357239,
+					"Value[0]": 4.94629430770874
 				},
-				"Time[0]": 64.0
+				"Time[0]": 66.694580078125
 			},
-			"KeyFrame Count[0]": 2
+			"ComponentFieldSublist[2]": {
+				"ComponentFieldSublist[0]": {
+					"Flags[0]": 0,
+					"NextHandle[0]": 0.0,
+					"Value[0]": 4.0
+				},
+				"Time[0]": 128.0
+			},
+			"KeyFrame Count[0]": 3
 		},
 		"ComponentFieldSublist[2]": {
 			"ComponentFieldSublist[0]": {
 				"ComponentFieldSublist[0]": {
 					"Flags[0]": 0,
-					"NextHandle[0]": -0.9068388938903809,
+					"NextHandle[0]": -0.7707096934318542,
 					"Value[0]": 1.0
 				},
 				"Time[0]": 0.0
@@ -1319,12 +1327,20 @@
 			"ComponentFieldSublist[1]": {
 				"ComponentFieldSublist[0]": {
 					"Flags[0]": 0,
-					"NextHandle[0]": 0.0,
-					"Value[0]": 0.10000000149011612
+					"NextHandle[0]": -0.08036390691995621,
+					"Value[0]": 0.15000000596046448
 				},
-				"Time[0]": 64.0
+				"Time[0]": 24.0
 			},
-			"KeyFrame Count[0]": 2
+			"ComponentFieldSublist[2]": {
+				"ComponentFieldSublist[0]": {
+					"Flags[0]": 0,
+					"NextHandle[0]": 0.0,
+					"Value[0]": 0.02500000037252903
+				},
+				"Time[0]": 128.0
+			},
+			"KeyFrame Count[0]": 3
 		},
 		"Enabled[0]": true,
 		"Max Brake Torque[0]": 40960.0,

@@ -1,7 +1,7 @@
 {
 	"Resource Data[0]": {
 		"Acceleration Structure Range[0]": 1.0,
-		"Bounce Transmittance Threshold[0]": 0.004999999888241291,
+		"Bounce Transmittance Threshold[0]": 0.05000000074505806,
 		"Flags[0]": 11,
 		"Max Trace Depth[0]": 2,
 		"Roughness Threshold[0]": 0.25,
