@@ -1292,16 +1292,35 @@
 			"ComponentFieldSublist[0]": {
 				"ComponentFieldSublist[0]": {
 					"Flags[0]": 0,
-					"NextHandle[0]": -1.0616848468780518,
-					"Value[0]": 2.0
+					"NextHandle[0]": 0.0,
+					"Value[0]": 8.0
 				},
 				"Time[0]": 0.0
 			},
 			"ComponentFieldSublist[1]": {
 				"ComponentFieldSublist[0]": {
 					"Flags[0]": 0,
-					"NextHandle[0]": -0.010358039289712906,
-					"Value[0]": 0.25
+					"NextHandle[0]": 0.0,
+					"Value[0]": 5.0
+				},
+				"Time[0]": 64.0
+			},
+			"KeyFrame Count[0]": 2
+		},
+		"ComponentFieldSublist[2]": {
+			"ComponentFieldSublist[0]": {
+				"ComponentFieldSublist[0]": {
+					"Flags[0]": 0,
+					"NextHandle[0]": -0.9068388938903809,
+					"Value[0]": 1.0
+				},
+				"Time[0]": 0.0
+			},
+			"ComponentFieldSublist[1]": {
+				"ComponentFieldSublist[0]": {
+					"Flags[0]": 0,
+					"NextHandle[0]": 0.0,
+					"Value[0]": 0.10000000149011612
 				},
 				"Time[0]": 64.0
 			},
