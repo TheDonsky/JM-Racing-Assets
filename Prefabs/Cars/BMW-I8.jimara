@@ -309,7 +309,7 @@
 		"Position[0]": [
 			-0.1899999976158142,
 			0.4000000059604645,
-			0.30000001192092896
+			0.4000000059604645
 		],
 		"Rotation[0]": [
 			0.0,
@@ -470,7 +470,7 @@
 		"Position[0]": [
 			-2.428770073947817e-08,
 			0.196260005235672,
-			-0.04249051958322525
+			0.057509489357471466
 		],
 		"Rotation[0]": [
 			0.0,
@@ -507,7 +507,7 @@
 		"Position[0]": [
 			5.361053112551417e-08,
 			0.5429412722587585,
-			-1.4082082509994507
+			-1.3082083463668823
 		],
 		"Rotation[0]": [
 			-9.944777488708496,
@@ -563,7 +563,7 @@
 		"Position[0]": [
 			1.037887145116656e-07,
 			0.7026469111442566,
-			-0.1914360523223877
+			-0.09143602102994919
 		],
 		"Rotation[0]": [
 			6.870064735412598,
@@ -600,7 +600,7 @@
 		"Position[0]": [
 			4.688320842660687e-08,
 			0.5009366869926453,
-			1.0704494714736938
+			1.1704494953155518
 		],
 		"Rotation[0]": [
 			16.117773056030273,
@@ -637,7 +637,7 @@
 		"Position[0]": [
 			-0.825999915599823,
 			0.08869659155607224,
-			1.4782192707061768
+			1.5782191753387451
 		],
 		"Rotation[0]": [
 			0.0,
@@ -658,9 +658,9 @@
 		"Friction Scale[0]": 2.0,
 		"Is Static[0]": false,
 		"Is Trigger[0]": true,
-		"Lateral Stiffness[0]": 1.25,
+		"Lateral Stiffness[0]": 1.5,
 		"Layer[0]": 0,
-		"LongitudinalStiffness[0]": 1.75,
+		"LongitudinalStiffness[0]": 2.0,
 		"Mass[0]": 25.0,
 		"Max Suspension Droop[0]": 0.4000000059604645,
 		"Name[0]": "WheelCollider_FL",
@@ -851,7 +851,7 @@
 		"Position[0]": [
 			0.825999915599823,
 			0.08869688957929611,
-			1.47821843624115
+			1.5782183408737183
 		],
 		"Rotation[0]": [
 			0.0,
@@ -872,9 +872,9 @@
 		"Friction Scale[0]": 2.0,
 		"Is Static[0]": false,
 		"Is Trigger[0]": true,
-		"Lateral Stiffness[0]": 1.25,
+		"Lateral Stiffness[0]": 1.5,
 		"Layer[0]": 0,
-		"LongitudinalStiffness[0]": 1.75,
+		"LongitudinalStiffness[0]": 2.0,
 		"Mass[0]": 25.0,
 		"Max Suspension Droop[0]": 0.4000000059604645,
 		"Name[0]": "WheelCollider_FR",
@@ -1024,7 +1024,7 @@
 		"Position[0]": [
 			-0.825999915599823,
 			0.08869659155607224,
-			-1.5700000524520874
+			-1.470000147819519
 		],
 		"Rotation[0]": [
 			0.0,
@@ -1045,9 +1045,9 @@
 		"Friction Scale[0]": 2.0,
 		"Is Static[0]": false,
 		"Is Trigger[0]": true,
-		"Lateral Stiffness[0]": 1.25,
+		"Lateral Stiffness[0]": 1.5,
 		"Layer[0]": 0,
-		"LongitudinalStiffness[0]": 1.75,
+		"LongitudinalStiffness[0]": 2.0,
 		"Mass[0]": 25.0,
 		"Max Suspension Droop[0]": 0.4000000059604645,
 		"Name[0]": "WheelCollider_RL",
@@ -1216,7 +1216,7 @@
 		"Position[0]": [
 			0.825999915599823,
 			0.08869688957929611,
-			-1.5700000524520874
+			-1.470000147819519
 		],
 		"Rotation[0]": [
 			0.0,
@@ -1237,9 +1237,9 @@
 		"Friction Scale[0]": 2.0,
 		"Is Static[0]": false,
 		"Is Trigger[0]": true,
-		"Lateral Stiffness[0]": 1.25,
+		"Lateral Stiffness[0]": 1.5,
 		"Layer[0]": 0,
-		"LongitudinalStiffness[0]": 1.75,
+		"LongitudinalStiffness[0]": 2.0,
 		"Mass[0]": 25.0,
 		"Max Suspension Droop[0]": 0.4000000059604645,
 		"Name[0]": "WheelCollider_RR",
@@ -1425,6 +1425,7 @@
 		"Static[0]": false
 	},
 	"Component[62]": {
+		"Brake Deadzone[0]": 0.10000000149011612,
 		"ComponentFieldSublist[0]": {
 			"ComponentFieldSublist[0]": {
 				"ComponentFieldSublist[0]": {
@@ -1475,7 +1476,7 @@
 			"ComponentFieldSublist[0]": {
 				"ComponentFieldSublist[0]": {
 					"Flags[0]": 0,
-					"NextHandle[0]": 0.0017654781695455313,
+					"NextHandle[0]": 0.0,
 					"Value[0]": 1.0
 				},
 				"Time[0]": 0.0
@@ -1483,35 +1484,49 @@
 			"ComponentFieldSublist[1]": {
 				"ComponentFieldSublist[0]": {
 					"Flags[0]": 0,
-					"NextHandle[0]": -0.3785157799720764,
-					"Value[0]": 0.5763251781463623
+					"NextHandle[0]": -0.32987165451049805,
+					"Value[0]": 0.610591471195221
 				},
-				"Time[0]": 12.0
+				"Time[0]": 16.0
 			},
 			"ComponentFieldSublist[2]": {
 				"ComponentFieldSublist[0]": {
-					"Flags[0]": 0,
-					"NextHandle[0]": -0.11307164281606674,
-					"Value[0]": 0.11511437594890594
+					"Flags[0]": 1,
+					"NextHandle[0]": -0.07762724161148071,
+					"PrevHandle[0]": 0.04433637857437134,
+					"Value[0]": 0.15000000596046448
 				},
-				"Time[0]": 24.0
+				"Time[0]": 32.0
 			},
 			"ComponentFieldSublist[3]": {
 				"ComponentFieldSublist[0]": {
 					"Flags[0]": 0,
+					"NextHandle[0]": -0.019917605444788933,
+					"Value[0]": 0.03500000014901161
+				},
+				"Time[0]": 73.49102020263672
+			},
+			"ComponentFieldSublist[4]": {
+				"ComponentFieldSublist[0]": {
+					"Flags[0]": 0,
 					"NextHandle[0]": 0.0,
-					"Value[0]": 0.004999999888241291
+					"Value[0]": 0.0020000000949949026
 				},
 				"Time[0]": 128.0
 			},
-			"KeyFrame Count[0]": 4
+			"KeyFrame Count[0]": 5
 		},
 		"Enabled[0]": true,
+		"Front Drive[0]": 0.0,
+		"Front Steering[0]": 1.0,
+		"Gas Deadzone[0]": 0.10000000149011612,
 		"Max Brake Torque[0]": 40960.0,
 		"Max Reverse Torque[0]": 1024.0,
 		"Max Steering Angle[0]": 32.0,
 		"Max Torque[0]": 2048.0,
 		"Name[0]": "Vehicle Controller",
+		"Rear Drive[0]": 1.0,
+		"Rear Steering[0]": 0.0,
 		"ReferenceId[0]": {
 			"Word[0]": 65,
 			"Word[1]": 0,
@@ -1519,13 +1534,13 @@
 			"Word[3]": 0
 		},
 		"ReferenceId[1]": {
-			"Word[0]": 68,
+			"Word[0]": 69,
 			"Word[1]": 0,
 			"Word[2]": 0,
 			"Word[3]": 0
 		},
 		"ReferenceId[2]": {
-			"Word[0]": 71,
+			"Word[0]": 73,
 			"Word[1]": 0,
 			"Word[2]": 0,
 			"Word[3]": 0
@@ -1576,7 +1591,7 @@
 			"Word[3]": 0
 		},
 		"ReferenceId[1]": {
-			"Word[0]": 67,
+			"Word[0]": 68,
 			"Word[1]": 0,
 			"Word[2]": 0,
 			"Word[3]": 0
@@ -1600,36 +1615,40 @@
 	},
 	"Component[67]": {
 		"Enabled[0]": true,
-		"Name[0]": "Break",
+		"Name[0]": "Gas_Key_Delayed",
+		"ReferenceId[0]": {
+			"Word[0]": 67,
+			"Word[1]": 0,
+			"Word[2]": 0,
+			"Word[3]": 0
+		},
+		"Update Speed[0]": 4.0,
+		"Use Unscaled Time[0]": true
+	},
+	"Component[68]": {
+		"Enabled[0]": true,
+		"Name[0]": "Brake",
 		"Operator[0]": 6,
 		"ReferenceId[0]": {
-			"Word[0]": 69,
+			"Word[0]": 70,
 			"Word[1]": 0,
 			"Word[2]": 0,
 			"Word[3]": 0
 		},
 		"ReferenceId[1]": {
-			"Word[0]": 70,
+			"Word[0]": 72,
 			"Word[1]": 0,
 			"Word[2]": 0,
 			"Word[3]": 0
 		}
 	},
-	"Component[68]": {
+	"Component[69]": {
 		"Axis[0]": 12,
 		"Deadzone[0]": 0.15000000596046448,
 		"Device[0]": 0,
 		"Enabled[0]": true,
 		"Flags[0]": 2,
-		"Name[0]": "Break_Gamepad"
-	},
-	"Component[69]": {
-		"Device[0]": 0,
-		"Enabled[0]": true,
-		"Flags[0]": 4,
-		"Key[0]": 32,
-		"Mode[0]": 2,
-		"Name[0]": "Break_Key"
+		"Name[0]": "Brake_Gamepad"
 	},
 	"Component[6]": {
 		"Enabled[0]": true,
@@ -1651,23 +1670,43 @@
 		]
 	},
 	"Component[70]": {
+		"Device[0]": 0,
+		"Enabled[0]": true,
+		"Flags[0]": 4,
+		"Key[0]": 32,
+		"Mode[0]": 2,
+		"Name[0]": "Brake_Key"
+	},
+	"Component[71]": {
+		"Enabled[0]": true,
+		"Name[0]": "Brake_Key_Delayed",
+		"ReferenceId[0]": {
+			"Word[0]": 71,
+			"Word[1]": 0,
+			"Word[2]": 0,
+			"Word[3]": 0
+		},
+		"Update Speed[0]": 4.0,
+		"Use Unscaled Time[0]": true
+	},
+	"Component[72]": {
 		"Enabled[0]": true,
 		"Name[0]": "Wheel",
 		"Operator[0]": 0,
 		"ReferenceId[0]": {
-			"Word[0]": 72,
+			"Word[0]": 74,
 			"Word[1]": 0,
 			"Word[2]": 0,
 			"Word[3]": 0
 		},
 		"ReferenceId[1]": {
-			"Word[0]": 73,
+			"Word[0]": 78,
 			"Word[1]": 0,
 			"Word[2]": 0,
 			"Word[3]": 0
 		}
 	},
-	"Component[71]": {
+	"Component[73]": {
 		"Axis[0]": 8,
 		"Deadzone[0]": 0.15000000596046448,
 		"Device[0]": 0,
@@ -1675,24 +1714,24 @@
 		"Flags[0]": 2,
 		"Name[0]": "Wheel_Gamepad"
 	},
-	"Component[72]": {
+	"Component[74]": {
 		"Enabled[0]": true,
 		"Name[0]": "Wheel_Keys",
 		"Operator[0]": 1,
 		"ReferenceId[0]": {
-			"Word[0]": 75,
+			"Word[0]": 77,
 			"Word[1]": 0,
 			"Word[2]": 0,
 			"Word[3]": 0
 		},
 		"ReferenceId[1]": {
-			"Word[0]": 74,
+			"Word[0]": 76,
 			"Word[1]": 0,
 			"Word[2]": 0,
 			"Word[3]": 0
 		}
 	},
-	"Component[73]": {
+	"Component[75]": {
 		"Device[0]": 0,
 		"Enabled[0]": true,
 		"Flags[0]": 4,
@@ -1700,7 +1739,7 @@
 		"Mode[0]": 2,
 		"Name[0]": "Wheel_LeftKey"
 	},
-	"Component[74]": {
+	"Component[76]": {
 		"Device[0]": 0,
 		"Enabled[0]": true,
 		"Flags[0]": 4,
@@ -1708,7 +1747,19 @@
 		"Mode[0]": 2,
 		"Name[0]": "Wheel_RightKey"
 	},
-	"Component[75]": {
+	"Component[77]": {
+		"Enabled[0]": true,
+		"Name[0]": "Wheel_Keys_Delayed",
+		"ReferenceId[0]": {
+			"Word[0]": 75,
+			"Word[1]": 0,
+			"Word[2]": 0,
+			"Word[3]": 0
+		},
+		"Update Speed[0]": 4.0,
+		"Use Unscaled Time[0]": true
+	},
+	"Component[78]": {
 		"Enabled[0]": true,
 		"Name[0]": "Car_CameraTarget",
 		"Position[0]": [
@@ -1727,7 +1778,7 @@
 			1.0
 		]
 	},
-	"Component[76]": {
+	"Component[79]": {
 		"Enabled[0]": true,
 		"InputMode[0]": 0,
 		"Name[0]": "CameraTargetPosition",
@@ -1738,41 +1789,6 @@
 			"Word[2]": 0,
 			"Word[3]": 0
 		}
-	},
-	"Component[77]": {
-		"Enabled[0]": true,
-		"Has Value[0]": true,
-		"Name[0]": "CameraTargetOffset",
-		"Value[0]": [
-			0.0,
-			1.0,
-			0.0
-		]
-	},
-	"Component[78]": {
-		"Enabled[0]": true,
-		"Name[0]": "CameraTarget",
-		"Operator[0]": 0,
-		"ReferenceId[0]": {
-			"Word[0]": 77,
-			"Word[1]": 0,
-			"Word[2]": 0,
-			"Word[3]": 0
-		},
-		"ReferenceId[1]": {
-			"Word[0]": 78,
-			"Word[1]": 0,
-			"Word[2]": 0,
-			"Word[3]": 0
-		}
-	},
-	"Component[79]": {
-		"Enabled[0]": true,
-		"Key Type[0]": 1,
-		"Key[0]": "PlayerCar_CameraTarget",
-		"Name[0]": "RegistryEntry",
-		"Registry Type[0]": 3,
-		"Stored Object[0]": 0
 	},
 	"Component[7]": {
 		"Cast Shadows[0]": true,
@@ -1817,6 +1833,41 @@
 	},
 	"Component[80]": {
 		"Enabled[0]": true,
+		"Has Value[0]": true,
+		"Name[0]": "CameraTargetOffset",
+		"Value[0]": [
+			0.0,
+			1.0,
+			0.0
+		]
+	},
+	"Component[81]": {
+		"Enabled[0]": true,
+		"Name[0]": "CameraTarget",
+		"Operator[0]": 0,
+		"ReferenceId[0]": {
+			"Word[0]": 80,
+			"Word[1]": 0,
+			"Word[2]": 0,
+			"Word[3]": 0
+		},
+		"ReferenceId[1]": {
+			"Word[0]": 81,
+			"Word[1]": 0,
+			"Word[2]": 0,
+			"Word[3]": 0
+		}
+	},
+	"Component[82]": {
+		"Enabled[0]": true,
+		"Key Type[0]": 1,
+		"Key[0]": "PlayerCar_CameraTarget",
+		"Name[0]": "RegistryEntry",
+		"Registry Type[0]": 3,
+		"Stored Object[0]": 0
+	},
+	"Component[83]": {
+		"Enabled[0]": true,
 		"InputMode[0]": 0,
 		"Name[0]": "Car_Velocity",
 		"No Input If Disabled[0]": 3,
@@ -1827,7 +1878,7 @@
 			"Word[3]": 0
 		}
 	},
-	"Component[81]": {
+	"Component[84]": {
 		"Enabled[0]": true,
 		"Key Type[0]": 1,
 		"Key[0]": "PlayerCar_Velocity",
@@ -2148,7 +2199,7 @@
 		"Node[3]": {
 			"Child Count[0]": 3,
 			"Node[0]": {
-				"Child Count[0]": 2,
+				"Child Count[0]": 3,
 				"Node[0]": {
 					"Child Count[0]": 0,
 					"Type[0]": "Jimara::OS::AxisInput"
@@ -2156,11 +2207,15 @@
 				"Node[1]": {
 					"Child Count[0]": 0,
 					"Type[0]": "Jimara::OS::KeyCodeInput"
+				},
+				"Node[2]": {
+					"Child Count[0]": 0,
+					"Type[0]": "Jimara::DelayedFloatInput"
 				},
 				"Type[0]": "Jimara::FloatArithmeticInput"
 			},
 			"Node[1]": {
-				"Child Count[0]": 2,
+				"Child Count[0]": 3,
 				"Node[0]": {
 					"Child Count[0]": 0,
 					"Type[0]": "Jimara::OS::AxisInput"
@@ -2169,10 +2224,14 @@
 					"Child Count[0]": 0,
 					"Type[0]": "Jimara::OS::KeyCodeInput"
 				},
+				"Node[2]": {
+					"Child Count[0]": 0,
+					"Type[0]": "Jimara::DelayedFloatInput"
+				},
 				"Type[0]": "Jimara::FloatArithmeticInput"
 			},
 			"Node[2]": {
-				"Child Count[0]": 2,
+				"Child Count[0]": 3,
 				"Node[0]": {
 					"Child Count[0]": 0,
 					"Type[0]": "Jimara::OS::AxisInput"
@@ -2188,6 +2247,10 @@
 						"Type[0]": "Jimara::OS::KeyCodeInput"
 					},
 					"Type[0]": "Jimara::FloatArithmeticInput"
+				},
+				"Node[2]": {
+					"Child Count[0]": 0,
+					"Type[0]": "Jimara::DelayedFloatInput"
 				},
 				"Type[0]": "Jimara::FloatArithmeticInput"
 			},
