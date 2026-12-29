@@ -1693,7 +1693,9 @@
 			"Word[1]": 0,
 			"Word[2]": 0,
 			"Word[3]": 0
-		}
+		},
+		"Velocity Epsilon[0]": 0.009999999776482582,
+		"Wheel Resistance[0]": 16.0
 	},
 	"Component[71]": {
 		"Enabled[0]": true,

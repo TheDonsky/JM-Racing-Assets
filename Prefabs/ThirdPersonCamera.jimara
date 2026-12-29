@@ -174,7 +174,7 @@
 		},
 		"Render Category[0]": 0,
 		"Render Priority[0]": 0,
-		"Renderer Flags[0]": 6
+		"Renderer Flags[0]": 15
 	},
 	"Component[20]": {
 		"Enabled[0]": true,
