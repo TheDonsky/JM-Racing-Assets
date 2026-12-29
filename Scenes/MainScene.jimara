@@ -37,10 +37,10 @@
 			"Word[3]": -51028504134101602
 		},
 		"ReferenceId[1]": {
-			"Word[0]": -2903144731837458136,
-			"Word[1]": -3839699559733675471,
-			"Word[2]": 7170974476541857150,
-			"Word[3]": 7845508624925294528
+			"Word[0]": 6986105324400754805,
+			"Word[1]": 4265433426219780471,
+			"Word[2]": 6824002144080595597,
+			"Word[3]": 6019181376679899339
 		},
 		"Static[0]": false
 	},
@@ -283,19 +283,15 @@
 	},
 	"Component[22]": {
 		"Enabled[0]": true,
-		"Name[0]": "Boxes"
-	},
-	"Component[23]": {
-		"Enabled[0]": true,
-		"Name[0]": "BoxGroup",
+		"Name[0]": "Big Ramp",
 		"Position[0]": [
-			41.747955322265625,
-			-4.764042387250811e-06,
-			7.478395462036133
+			-44.86761474609375,
+			9.105302751777344e-07,
+			14.743494033813477
 		],
 		"Rotation[0]": [
 			-0.0,
-			31.547805786132813,
+			49.99999237060547,
 			0.0
 		],
 		"Scale[0]": [
@@ -304,30 +300,79 @@
 			1.0
 		]
 	},
-	"Component[24]": {
+	"Component[23]": {
 		"Enabled[0]": true,
-		"Name[0]": "Subscene",
+		"Name[0]": "Ramp",
+		"Position[0]": [
+			-4.0,
+			1.054031491279602,
+			4.958827972412109
+		],
+		"Rotation[0]": [
+			-12.0,
+			0.0,
+			0.0
+		],
+		"Scale[0]": [
+			8.0,
+			2.0,
+			20.0
+		]
+	},
+	"Component[24]": {
+		"Cast Shadows[0]": true,
+		"ComponentFieldSublist[0]": {
+			"Boundary Offset[0]": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"Boundary Thickness[0]": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"Has Max On-Screen Size[0]": false,
+			"Min On-Screen Size[0]": 0.0,
+			"ReferenceId[0]": {
+				"Word[0]": 0,
+				"Word[1]": 0,
+				"Word[2]": 0,
+				"Word[3]": 0
+			}
+		},
+		"Enabled[0]": true,
+		"Geometry Type[0]": 0,
+		"Instanced[0]": true,
+		"Layer[0]": 0,
+		"Name[0]": "MeshRenderer",
 		"ReferenceId[0]": {
-			"Word[0]": 8549520416939272349,
-			"Word[1]": -4285636652599820537,
-			"Word[2]": -6374520123050693877,
-			"Word[3]": 6645127751277396818
-		}
+			"Word[0]": 261803093624518717,
+			"Word[1]": -3096385672813244592,
+			"Word[2]": 5133521462723329183,
+			"Word[3]": -7175491678230488500
+		},
+		"ReferenceId[1]": {
+			"Word[0]": 6457349934087075929,
+			"Word[1]": 8979713237475174830,
+			"Word[2]": 4055825557025659673,
+			"Word[3]": 4397898001025078032
+		},
+		"Static[0]": false
 	},
 	"Component[25]": {
 		"Enabled[0]": true,
-		"Name[0]": "BoxGroup",
-		"Position[0]": [
-			25.490671157836914,
-			-1.1398631158954231e-06,
-			39.843849182128906
-		],
-		"Rotation[0]": [
-			-0.0,
-			-39.08261489868164,
-			-0.0
-		],
-		"Scale[0]": [
+		"Is Static[0]": false,
+		"Is Trigger[0]": false,
+		"Layer[0]": 0,
+		"Name[0]": "BoxCollider",
+		"ReferenceId[0]": {
+			"Word[0]": 0,
+			"Word[1]": 0,
+			"Word[2]": 0,
+			"Word[3]": 0
+		},
+		"Size[0]": [
 			1.0,
 			1.0,
 			1.0
@@ -335,60 +380,99 @@
 	},
 	"Component[26]": {
 		"Enabled[0]": true,
-		"Name[0]": "Subscene",
-		"ReferenceId[0]": {
-			"Word[0]": 8549520416939272349,
-			"Word[1]": -4285636652599820537,
-			"Word[2]": -6374520123050693877,
-			"Word[3]": 6645127751277396818
-		}
-	},
-	"Component[27]": {
-		"Enabled[0]": true,
-		"Name[0]": "BoxGroup",
+		"Name[0]": "Ramp",
 		"Position[0]": [
-			16.902812957763672,
-			-1.177848389488645e-06,
-			12.124364852905273
+			-4.0,
+			6.894161224365234,
+			22.669809341430664
 		],
 		"Rotation[0]": [
-			-0.0,
-			7.461984634399414,
+			-24.0,
+			0.0,
 			0.0
 		],
 		"Scale[0]": [
+			8.0,
+			2.0,
+			20.0
+		]
+	},
+	"Component[27]": {
+		"Cast Shadows[0]": true,
+		"ComponentFieldSublist[0]": {
+			"Boundary Offset[0]": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"Boundary Thickness[0]": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"Has Max On-Screen Size[0]": false,
+			"Min On-Screen Size[0]": 0.0,
+			"ReferenceId[0]": {
+				"Word[0]": 0,
+				"Word[1]": 0,
+				"Word[2]": 0,
+				"Word[3]": 0
+			}
+		},
+		"Enabled[0]": true,
+		"Geometry Type[0]": 0,
+		"Instanced[0]": true,
+		"Layer[0]": 0,
+		"Name[0]": "MeshRenderer",
+		"ReferenceId[0]": {
+			"Word[0]": 261803093624518717,
+			"Word[1]": -3096385672813244592,
+			"Word[2]": 5133521462723329183,
+			"Word[3]": -7175491678230488500
+		},
+		"ReferenceId[1]": {
+			"Word[0]": 6457349934087075929,
+			"Word[1]": 8979713237475174830,
+			"Word[2]": 4055825557025659673,
+			"Word[3]": 4397898001025078032
+		},
+		"Static[0]": false
+	},
+	"Component[28]": {
+		"Enabled[0]": true,
+		"Is Static[0]": false,
+		"Is Trigger[0]": false,
+		"Layer[0]": 0,
+		"Name[0]": "BoxCollider",
+		"ReferenceId[0]": {
+			"Word[0]": 0,
+			"Word[1]": 0,
+			"Word[2]": 0,
+			"Word[3]": 0
+		},
+		"Size[0]": [
 			1.0,
 			1.0,
 			1.0
 		]
 	},
-	"Component[28]": {
-		"Enabled[0]": true,
-		"Name[0]": "Subscene",
-		"ReferenceId[0]": {
-			"Word[0]": 8549520416939272349,
-			"Word[1]": -4285636652599820537,
-			"Word[2]": -6374520123050693877,
-			"Word[3]": 6645127751277396818
-		}
-	},
 	"Component[29]": {
 		"Enabled[0]": true,
-		"Name[0]": "BoxGroup",
+		"Name[0]": "Ramp",
 		"Position[0]": [
-			-11.147523880004883,
-			2.446330881866743e-06,
-			35.03725814819336
+			-4.0,
+			16.440156936645508,
+			38.59148406982422
 		],
 		"Rotation[0]": [
-			-0.0,
-			-63.16844177246094,
-			-0.0
+			-38.0,
+			0.0,
+			0.0
 		],
 		"Scale[0]": [
-			1.0,
-			1.0,
-			1.0
+			8.0,
+			2.0,
+			20.0
 		]
 	},
 	"Component[2]": {
@@ -411,29 +495,59 @@
 		]
 	},
 	"Component[30]": {
+		"Cast Shadows[0]": true,
+		"ComponentFieldSublist[0]": {
+			"Boundary Offset[0]": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"Boundary Thickness[0]": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"Has Max On-Screen Size[0]": false,
+			"Min On-Screen Size[0]": 0.0,
+			"ReferenceId[0]": {
+				"Word[0]": 0,
+				"Word[1]": 0,
+				"Word[2]": 0,
+				"Word[3]": 0
+			}
+		},
 		"Enabled[0]": true,
-		"Name[0]": "Subscene",
+		"Geometry Type[0]": 0,
+		"Instanced[0]": true,
+		"Layer[0]": 0,
+		"Name[0]": "MeshRenderer",
 		"ReferenceId[0]": {
-			"Word[0]": 8549520416939272349,
-			"Word[1]": -4285636652599820537,
-			"Word[2]": -6374520123050693877,
-			"Word[3]": 6645127751277396818
-		}
+			"Word[0]": 261803093624518717,
+			"Word[1]": -3096385672813244592,
+			"Word[2]": 5133521462723329183,
+			"Word[3]": -7175491678230488500
+		},
+		"ReferenceId[1]": {
+			"Word[0]": 6457349934087075929,
+			"Word[1]": 8979713237475174830,
+			"Word[2]": 4055825557025659673,
+			"Word[3]": 4397898001025078032
+		},
+		"Static[0]": false
 	},
 	"Component[31]": {
 		"Enabled[0]": true,
-		"Name[0]": "BoxGroup",
-		"Position[0]": [
-			7.744785308837891,
-			-2.8973208827665076e-06,
-			50.276695251464844
-		],
-		"Rotation[0]": [
-			-0.0,
-			31.547805786132813,
-			0.0
-		],
-		"Scale[0]": [
+		"Is Static[0]": false,
+		"Is Trigger[0]": false,
+		"Layer[0]": 0,
+		"Name[0]": "BoxCollider",
+		"ReferenceId[0]": {
+			"Word[0]": 0,
+			"Word[1]": 0,
+			"Word[2]": 0,
+			"Word[3]": 0
+		},
+		"Size[0]": [
 			1.0,
 			1.0,
 			1.0
@@ -441,47 +555,77 @@
 	},
 	"Component[32]": {
 		"Enabled[0]": true,
-		"Name[0]": "Subscene",
-		"ReferenceId[0]": {
-			"Word[0]": 8549520416939272349,
-			"Word[1]": -4285636652599820537,
-			"Word[2]": -6374520123050693877,
-			"Word[3]": 6645127751277396818
-		}
-	},
-	"Component[33]": {
-		"Enabled[0]": true,
-		"Name[0]": "Gate",
+		"Name[0]": "Ramp",
 		"Position[0]": [
-			22.640737533569336,
-			-2.4697503704373958e-06,
-			60.4838752746582
+			4.0,
+			6.894161224365234,
+			22.669815063476563
 		],
 		"Rotation[0]": [
-			0.0,
+			-24.0,
 			0.0,
 			0.0
 		],
 		"Scale[0]": [
-			1.0,
-			1.0,
-			1.0
+			8.0,
+			2.0,
+			20.0
 		]
+	},
+	"Component[33]": {
+		"Cast Shadows[0]": true,
+		"ComponentFieldSublist[0]": {
+			"Boundary Offset[0]": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"Boundary Thickness[0]": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"Has Max On-Screen Size[0]": false,
+			"Min On-Screen Size[0]": 0.0,
+			"ReferenceId[0]": {
+				"Word[0]": 0,
+				"Word[1]": 0,
+				"Word[2]": 0,
+				"Word[3]": 0
+			}
+		},
+		"Enabled[0]": true,
+		"Geometry Type[0]": 0,
+		"Instanced[0]": true,
+		"Layer[0]": 0,
+		"Name[0]": "MeshRenderer",
+		"ReferenceId[0]": {
+			"Word[0]": 261803093624518717,
+			"Word[1]": -3096385672813244592,
+			"Word[2]": 5133521462723329183,
+			"Word[3]": -7175491678230488500
+		},
+		"ReferenceId[1]": {
+			"Word[0]": 6457349934087075929,
+			"Word[1]": 8979713237475174830,
+			"Word[2]": 4055825557025659673,
+			"Word[3]": 4397898001025078032
+		},
+		"Static[0]": false
 	},
 	"Component[34]": {
 		"Enabled[0]": true,
-		"Name[0]": "PoleA",
-		"Position[0]": [
-			-4.0,
-			0.0,
-			0.0
-		],
-		"Rotation[0]": [
-			0.0,
-			0.0,
-			0.0
-		],
-		"Scale[0]": [
+		"Is Static[0]": false,
+		"Is Trigger[0]": false,
+		"Layer[0]": 0,
+		"Name[0]": "BoxCollider",
+		"ReferenceId[0]": {
+			"Word[0]": 0,
+			"Word[1]": 0,
+			"Word[2]": 0,
+			"Word[3]": 0
+		},
+		"Size[0]": [
 			1.0,
 			1.0,
 			1.0
@@ -489,21 +633,21 @@
 	},
 	"Component[35]": {
 		"Enabled[0]": true,
-		"Name[0]": "Column",
+		"Name[0]": "Ramp",
 		"Position[0]": [
-			0.0,
-			2.0,
-			0.0
+			4.0,
+			1.054031491279602,
+			4.958827972412109
 		],
 		"Rotation[0]": [
-			90.0,
+			-12.0,
 			0.0,
 			0.0
 		],
 		"Scale[0]": [
-			0.10000000149011612,
-			0.10000000149011612,
-			4.0
+			8.0,
+			2.0,
+			20.0
 		]
 	},
 	"Component[36]": {
@@ -534,10 +678,10 @@
 		"Layer[0]": 0,
 		"Name[0]": "MeshRenderer",
 		"ReferenceId[0]": {
-			"Word[0]": 551530271964618490,
-			"Word[1]": 4083490549531726372,
-			"Word[2]": -1608521260534961102,
-			"Word[3]": -1015014361078007912
+			"Word[0]": 261803093624518717,
+			"Word[1]": -3096385672813244592,
+			"Word[2]": 5133521462723329183,
+			"Word[3]": -7175491678230488500
 		},
 		"ReferenceId[1]": {
 			"Word[0]": 6457349934087075929,
@@ -549,59 +693,81 @@
 	},
 	"Component[37]": {
 		"Enabled[0]": true,
-		"Name[0]": "Door",
-		"Position[0]": [
-			0.0,
-			2.0,
-			0.0
-		],
-		"Rotation[0]": [
-			0.0,
-			0.0,
-			0.0
-		],
-		"Scale[0]": [
+		"Is Static[0]": false,
+		"Is Trigger[0]": false,
+		"Layer[0]": 0,
+		"Name[0]": "BoxCollider",
+		"ReferenceId[0]": {
+			"Word[0]": 0,
+			"Word[1]": 0,
+			"Word[2]": 0,
+			"Word[3]": 0
+		},
+		"Size[0]": [
 			1.0,
 			1.0,
 			1.0
 		]
 	},
 	"Component[38]": {
-		"Angular Velocity[0]": [
-			0.0,
-			0.0,
-			0.0
-		],
-		"Enable CCD[0]": true,
 		"Enabled[0]": true,
-		"Kinematic[0]": false,
-		"Lock[0]": 47,
-		"Mass[0]": 512.0,
-		"Name[0]": "Rigidbody",
-		"Velocity[0]": [
-			0.0,
-			0.0,
-			0.0
-		]
-	},
-	"Component[39]": {
-		"Enabled[0]": true,
-		"Name[0]": "Offset",
+		"Name[0]": "Ramp",
 		"Position[0]": [
-			2.0,
-			0.0,
-			0.0
+			4.0,
+			16.440156936645508,
+			38.59148406982422
 		],
 		"Rotation[0]": [
-			0.0,
+			-38.0,
 			0.0,
 			0.0
 		],
 		"Scale[0]": [
-			4.0,
-			3.799999952316284,
-			0.05000000074505806
+			8.0,
+			2.0,
+			20.0
 		]
+	},
+	"Component[39]": {
+		"Cast Shadows[0]": true,
+		"ComponentFieldSublist[0]": {
+			"Boundary Offset[0]": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"Boundary Thickness[0]": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"Has Max On-Screen Size[0]": false,
+			"Min On-Screen Size[0]": 0.0,
+			"ReferenceId[0]": {
+				"Word[0]": 0,
+				"Word[1]": 0,
+				"Word[2]": 0,
+				"Word[3]": 0
+			}
+		},
+		"Enabled[0]": true,
+		"Geometry Type[0]": 0,
+		"Instanced[0]": true,
+		"Layer[0]": 0,
+		"Name[0]": "MeshRenderer",
+		"ReferenceId[0]": {
+			"Word[0]": 261803093624518717,
+			"Word[1]": -3096385672813244592,
+			"Word[2]": 5133521462723329183,
+			"Word[3]": -7175491678230488500
+		},
+		"ReferenceId[1]": {
+			"Word[0]": 6457349934087075929,
+			"Word[1]": 8979713237475174830,
+			"Word[2]": 4055825557025659673,
+			"Word[3]": 4397898001025078032
+		},
+		"Static[0]": false
 	},
 	"Component[3]": {
 		"Ambient Light Amount[0]": 0.10000000149011612,
@@ -628,7 +794,7 @@
 		},
 		"Enabled[0]": true,
 		"Filter Size[0]": 5,
-		"Intensity[0]": 1.0,
+		"Intensity[0]": 3.0,
 		"Name[0]": "DirectionalLight",
 		"ReferenceId[0]": {
 			"Word[0]": 0,
@@ -647,6 +813,349 @@
 		"Shadow Softness[0]": 0.5
 	},
 	"Component[40]": {
+		"Enabled[0]": true,
+		"Is Static[0]": false,
+		"Is Trigger[0]": false,
+		"Layer[0]": 0,
+		"Name[0]": "BoxCollider",
+		"ReferenceId[0]": {
+			"Word[0]": 0,
+			"Word[1]": 0,
+			"Word[2]": 0,
+			"Word[3]": 0
+		},
+		"Size[0]": [
+			1.0,
+			1.0,
+			1.0
+		]
+	},
+	"Component[41]": {
+		"Enabled[0]": true,
+		"Name[0]": "Boxes"
+	},
+	"Component[42]": {
+		"Enabled[0]": true,
+		"Name[0]": "BoxGroup",
+		"Position[0]": [
+			41.747955322265625,
+			-4.764042387250811e-06,
+			7.478395462036133
+		],
+		"Rotation[0]": [
+			-0.0,
+			31.547805786132813,
+			0.0
+		],
+		"Scale[0]": [
+			1.0,
+			1.0,
+			1.0
+		]
+	},
+	"Component[43]": {
+		"Enabled[0]": true,
+		"Name[0]": "Subscene",
+		"ReferenceId[0]": {
+			"Word[0]": 8549520416939272349,
+			"Word[1]": -4285636652599820537,
+			"Word[2]": -6374520123050693877,
+			"Word[3]": 6645127751277396818
+		}
+	},
+	"Component[44]": {
+		"Enabled[0]": true,
+		"Name[0]": "BoxGroup",
+		"Position[0]": [
+			25.490671157836914,
+			-1.1398631158954231e-06,
+			39.843849182128906
+		],
+		"Rotation[0]": [
+			-0.0,
+			-39.08261489868164,
+			-0.0
+		],
+		"Scale[0]": [
+			1.0,
+			1.0,
+			1.0
+		]
+	},
+	"Component[45]": {
+		"Enabled[0]": true,
+		"Name[0]": "Subscene",
+		"ReferenceId[0]": {
+			"Word[0]": 8549520416939272349,
+			"Word[1]": -4285636652599820537,
+			"Word[2]": -6374520123050693877,
+			"Word[3]": 6645127751277396818
+		}
+	},
+	"Component[46]": {
+		"Enabled[0]": true,
+		"Name[0]": "BoxGroup",
+		"Position[0]": [
+			16.902812957763672,
+			-1.177848389488645e-06,
+			12.124364852905273
+		],
+		"Rotation[0]": [
+			-0.0,
+			7.461984634399414,
+			0.0
+		],
+		"Scale[0]": [
+			1.0,
+			1.0,
+			1.0
+		]
+	},
+	"Component[47]": {
+		"Enabled[0]": true,
+		"Name[0]": "Subscene",
+		"ReferenceId[0]": {
+			"Word[0]": 8549520416939272349,
+			"Word[1]": -4285636652599820537,
+			"Word[2]": -6374520123050693877,
+			"Word[3]": 6645127751277396818
+		}
+	},
+	"Component[48]": {
+		"Enabled[0]": true,
+		"Name[0]": "BoxGroup",
+		"Position[0]": [
+			-11.147523880004883,
+			2.446330881866743e-06,
+			35.03725814819336
+		],
+		"Rotation[0]": [
+			-0.0,
+			-63.16844177246094,
+			-0.0
+		],
+		"Scale[0]": [
+			1.0,
+			1.0,
+			1.0
+		]
+	},
+	"Component[49]": {
+		"Enabled[0]": true,
+		"Name[0]": "Subscene",
+		"ReferenceId[0]": {
+			"Word[0]": 8549520416939272349,
+			"Word[1]": -4285636652599820537,
+			"Word[2]": -6374520123050693877,
+			"Word[3]": 6645127751277396818
+		}
+	},
+	"Component[4]": {
+		"Color[0]": [
+			1.0,
+			1.0,
+			1.0
+		],
+		"Enabled[0]": true,
+		"Intensity[0]": 1.0,
+		"Name[0]": "HDRILight",
+		"ReferenceId[0]": {
+			"Word[0]": -2285089232362018794,
+			"Word[1]": 1887678755197004542,
+			"Word[2]": 1492819644665529629,
+			"Word[3]": 5190592013006759090
+		},
+		"ReferenceId[1]": {
+			"Word[0]": 0,
+			"Word[1]": 0,
+			"Word[2]": 0,
+			"Word[3]": 0
+		}
+	},
+	"Component[50]": {
+		"Enabled[0]": true,
+		"Name[0]": "BoxGroup",
+		"Position[0]": [
+			7.744785308837891,
+			-2.8973208827665076e-06,
+			50.276695251464844
+		],
+		"Rotation[0]": [
+			-0.0,
+			31.547805786132813,
+			0.0
+		],
+		"Scale[0]": [
+			1.0,
+			1.0,
+			1.0
+		]
+	},
+	"Component[51]": {
+		"Enabled[0]": true,
+		"Name[0]": "Subscene",
+		"ReferenceId[0]": {
+			"Word[0]": 8549520416939272349,
+			"Word[1]": -4285636652599820537,
+			"Word[2]": -6374520123050693877,
+			"Word[3]": 6645127751277396818
+		}
+	},
+	"Component[52]": {
+		"Enabled[0]": true,
+		"Name[0]": "Gate",
+		"Position[0]": [
+			22.640737533569336,
+			-2.4697503704373958e-06,
+			60.4838752746582
+		],
+		"Rotation[0]": [
+			0.0,
+			0.0,
+			0.0
+		],
+		"Scale[0]": [
+			1.0,
+			1.0,
+			1.0
+		]
+	},
+	"Component[53]": {
+		"Enabled[0]": true,
+		"Name[0]": "PoleA",
+		"Position[0]": [
+			-4.0,
+			0.0,
+			0.0
+		],
+		"Rotation[0]": [
+			0.0,
+			0.0,
+			0.0
+		],
+		"Scale[0]": [
+			1.0,
+			1.0,
+			1.0
+		]
+	},
+	"Component[54]": {
+		"Enabled[0]": true,
+		"Name[0]": "Column",
+		"Position[0]": [
+			0.0,
+			2.0,
+			0.0
+		],
+		"Rotation[0]": [
+			90.0,
+			0.0,
+			0.0
+		],
+		"Scale[0]": [
+			0.10000000149011612,
+			0.10000000149011612,
+			4.0
+		]
+	},
+	"Component[55]": {
+		"Cast Shadows[0]": true,
+		"ComponentFieldSublist[0]": {
+			"Boundary Offset[0]": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"Boundary Thickness[0]": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"Has Max On-Screen Size[0]": false,
+			"Min On-Screen Size[0]": 0.0,
+			"ReferenceId[0]": {
+				"Word[0]": 0,
+				"Word[1]": 0,
+				"Word[2]": 0,
+				"Word[3]": 0
+			}
+		},
+		"Enabled[0]": true,
+		"Geometry Type[0]": 0,
+		"Instanced[0]": true,
+		"Layer[0]": 0,
+		"Name[0]": "MeshRenderer",
+		"ReferenceId[0]": {
+			"Word[0]": 551530271964618490,
+			"Word[1]": 4083490549531726372,
+			"Word[2]": -1608521260534961102,
+			"Word[3]": -1015014361078007912
+		},
+		"ReferenceId[1]": {
+			"Word[0]": 6457349934087075929,
+			"Word[1]": 8979713237475174830,
+			"Word[2]": 4055825557025659673,
+			"Word[3]": 4397898001025078032
+		},
+		"Static[0]": false
+	},
+	"Component[56]": {
+		"Enabled[0]": true,
+		"Name[0]": "Door",
+		"Position[0]": [
+			0.0,
+			2.0,
+			0.0
+		],
+		"Rotation[0]": [
+			0.0,
+			0.0,
+			0.0
+		],
+		"Scale[0]": [
+			1.0,
+			1.0,
+			1.0
+		]
+	},
+	"Component[57]": {
+		"Angular Velocity[0]": [
+			0.0,
+			0.0,
+			0.0
+		],
+		"Enable CCD[0]": true,
+		"Enabled[0]": true,
+		"Kinematic[0]": false,
+		"Lock[0]": 47,
+		"Mass[0]": 512.0,
+		"Name[0]": "Rigidbody",
+		"Velocity[0]": [
+			0.0,
+			0.0,
+			0.0
+		]
+	},
+	"Component[58]": {
+		"Enabled[0]": true,
+		"Name[0]": "Offset",
+		"Position[0]": [
+			2.0,
+			0.0,
+			0.0
+		],
+		"Rotation[0]": [
+			0.0,
+			0.0,
+			0.0
+		],
+		"Scale[0]": [
+			4.0,
+			3.799999952316284,
+			0.05000000074505806
+		]
+	},
+	"Component[59]": {
 		"Cast Shadows[0]": true,
 		"ComponentFieldSublist[0]": {
 			"Boundary Offset[0]": [
@@ -687,7 +1196,16 @@
 		},
 		"Static[0]": false
 	},
-	"Component[41]": {
+	"Component[5]": {
+		"Clear If Null[0]": true,
+		"Enabled[0]": true,
+		"Field Name[0]": "Camera",
+		"Key Type[0]": 1,
+		"Key[0]": "MainCamera",
+		"Name[0]": "FieldFromRegistry",
+		"Registry Type[0]": 3
+	},
+	"Component[60]": {
 		"Enabled[0]": true,
 		"Is Static[0]": false,
 		"Is Trigger[0]": false,
@@ -705,7 +1223,7 @@
 			1.0
 		]
 	},
-	"Component[42]": {
+	"Component[61]": {
 		"Enabled[0]": true,
 		"Name[0]": "SideA",
 		"Position[0]": [
@@ -724,7 +1242,7 @@
 			8.0
 		]
 	},
-	"Component[43]": {
+	"Component[62]": {
 		"Cast Shadows[0]": true,
 		"ComponentFieldSublist[0]": {
 			"Boundary Offset[0]": [
@@ -765,7 +1283,7 @@
 		},
 		"Static[0]": false
 	},
-	"Component[44]": {
+	"Component[63]": {
 		"Enabled[0]": true,
 		"Is Static[0]": false,
 		"Is Trigger[0]": false,
@@ -783,7 +1301,7 @@
 			1.0
 		]
 	},
-	"Component[45]": {
+	"Component[64]": {
 		"Enabled[0]": true,
 		"Name[0]": "PoleB",
 		"Position[0]": [
@@ -802,7 +1320,7 @@
 			1.0
 		]
 	},
-	"Component[46]": {
+	"Component[65]": {
 		"Enabled[0]": true,
 		"Name[0]": "Column",
 		"Position[0]": [
@@ -821,7 +1339,7 @@
 			4.0
 		]
 	},
-	"Component[47]": {
+	"Component[66]": {
 		"Cast Shadows[0]": true,
 		"ComponentFieldSublist[0]": {
 			"Boundary Offset[0]": [
@@ -862,7 +1380,7 @@
 		},
 		"Static[0]": false
 	},
-	"Component[48]": {
+	"Component[67]": {
 		"Enabled[0]": true,
 		"Name[0]": "Door",
 		"Position[0]": [
@@ -881,7 +1399,7 @@
 			1.0
 		]
 	},
-	"Component[49]": {
+	"Component[68]": {
 		"Angular Velocity[0]": [
 			0.0,
 			0.0,
@@ -899,29 +1417,7 @@
 			0.0
 		]
 	},
-	"Component[4]": {
-		"Color[0]": [
-			1.0,
-			1.0,
-			1.0
-		],
-		"Enabled[0]": true,
-		"Intensity[0]": 1.0,
-		"Name[0]": "HDRILight",
-		"ReferenceId[0]": {
-			"Word[0]": -2285089232362018794,
-			"Word[1]": 1887678755197004542,
-			"Word[2]": 1492819644665529629,
-			"Word[3]": 5190592013006759090
-		},
-		"ReferenceId[1]": {
-			"Word[0]": 0,
-			"Word[1]": 0,
-			"Word[2]": 0,
-			"Word[3]": 0
-		}
-	},
-	"Component[50]": {
+	"Component[69]": {
 		"Enabled[0]": true,
 		"Name[0]": "Offset",
 		"Position[0]": [
@@ -940,7 +1436,11 @@
 			0.05000000074505806
 		]
 	},
-	"Component[51]": {
+	"Component[6]": {
+		"Enabled[0]": true,
+		"Name[0]": "PostFX"
+	},
+	"Component[70]": {
 		"Cast Shadows[0]": true,
 		"ComponentFieldSublist[0]": {
 			"Boundary Offset[0]": [
@@ -981,7 +1481,7 @@
 		},
 		"Static[0]": false
 	},
-	"Component[52]": {
+	"Component[71]": {
 		"Enabled[0]": true,
 		"Is Static[0]": false,
 		"Is Trigger[0]": false,
@@ -999,7 +1499,7 @@
 			1.0
 		]
 	},
-	"Component[53]": {
+	"Component[72]": {
 		"Enabled[0]": true,
 		"Name[0]": "SideB",
 		"Position[0]": [
@@ -1018,7 +1518,7 @@
 			8.0
 		]
 	},
-	"Component[54]": {
+	"Component[73]": {
 		"Cast Shadows[0]": true,
 		"ComponentFieldSublist[0]": {
 			"Boundary Offset[0]": [
@@ -1059,7 +1559,7 @@
 		},
 		"Static[0]": false
 	},
-	"Component[55]": {
+	"Component[74]": {
 		"Enabled[0]": true,
 		"Is Static[0]": false,
 		"Is Trigger[0]": false,
@@ -1077,7 +1577,7 @@
 			1.0
 		]
 	},
-	"Component[56]": {
+	"Component[75]": {
 		"Enabled[0]": true,
 		"Name[0]": "UI Canvas",
 		"Reference Size[0]": [
@@ -1088,7 +1588,7 @@
 		"Render Priority[0]": 0,
 		"Width Bias[0]": 0.0
 	},
-	"Component[57]": {
+	"Component[76]": {
 		"Anchor Min[0]": [
 			-0.5,
 			0.5
@@ -1121,7 +1621,7 @@
 			1.0
 		]
 	},
-	"Component[58]": {
+	"Component[77]": {
 		"Color[0]": [
 			0.5398229956626892,
 			0.5398229956626892,
@@ -1138,7 +1638,7 @@
 			"Word[3]": 0
 		}
 	},
-	"Component[59]": {
+	"Component[78]": {
 		"Color[0]": [
 			0.33185839653015137,
 			0.0,
@@ -1160,71 +1660,18 @@
 		"Text[0]": "000K/H\n",
 		"Vertical Alignment[0]": 0.0
 	},
-	"Component[5]": {
-		"Clear If Null[0]": true,
-		"Enabled[0]": true,
-		"Field Name[0]": "Camera",
-		"Key Type[0]": 1,
-		"Key[0]": "MainCamera",
-		"Name[0]": "FieldFromRegistry",
-		"Registry Type[0]": 3
-	},
-	"Component[60]": {
+	"Component[79]": {
 		"Enabled[0]": true,
 		"Name[0]": "FloatInputToTextBox",
 		"Precision[0]": 0,
 		"Prefix[0]": "",
 		"ReferenceId[0]": {
-			"Word[0]": 62,
+			"Word[0]": 81,
 			"Word[1]": 0,
 			"Word[2]": 0,
 			"Word[3]": 0
 		},
 		"Suffix[0]": "K/H"
-	},
-	"Component[61]": {
-		"Enabled[0]": true,
-		"Name[0]": "CarSpeedInKPH",
-		"Operator[0]": 2,
-		"ReferenceId[0]": {
-			"Word[0]": 64,
-			"Word[1]": 0,
-			"Word[2]": 0,
-			"Word[3]": 0
-		},
-		"ReferenceId[1]": {
-			"Word[0]": 65,
-			"Word[1]": 0,
-			"Word[2]": 0,
-			"Word[3]": 0
-		}
-	},
-	"Component[62]": {
-		"Enabled[0]": true,
-		"Key Type[0]": 1,
-		"Key[0]": "PlayerCar_Velocity",
-		"Name[0]": "Car_Velocity",
-		"Registry Type[0]": 3
-	},
-	"Component[63]": {
-		"Enabled[0]": true,
-		"Name[0]": "CarSpeed_MS",
-		"ReferenceId[0]": {
-			"Word[0]": 63,
-			"Word[1]": 0,
-			"Word[2]": 0,
-			"Word[3]": 0
-		}
-	},
-	"Component[64]": {
-		"Enabled[0]": true,
-		"Has Value[0]": true,
-		"Name[0]": "MS_TO_KPH",
-		"Value[0]": 3.5999999046325684
-	},
-	"Component[6]": {
-		"Enabled[0]": true,
-		"Name[0]": "PostFX"
 	},
 	"Component[7]": {
 		"Bloom Background[0]": true,
@@ -1243,6 +1690,414 @@
 		"Strength[0]": 1.0,
 		"Threshold Size[0]": 0.10000000149011612,
 		"Threshold[0]": 0.8999999761581421
+	},
+	"Component[80]": {
+		"Enabled[0]": true,
+		"Name[0]": "CarSpeedInKPH",
+		"Operator[0]": 2,
+		"ReferenceId[0]": {
+			"Word[0]": 83,
+			"Word[1]": 0,
+			"Word[2]": 0,
+			"Word[3]": 0
+		},
+		"ReferenceId[1]": {
+			"Word[0]": 84,
+			"Word[1]": 0,
+			"Word[2]": 0,
+			"Word[3]": 0
+		}
+	},
+	"Component[81]": {
+		"Enabled[0]": true,
+		"Key Type[0]": 1,
+		"Key[0]": "PlayerCar_Velocity",
+		"Name[0]": "Car_Velocity",
+		"Registry Type[0]": 3
+	},
+	"Component[82]": {
+		"Enabled[0]": true,
+		"Name[0]": "CarSpeed_MS",
+		"ReferenceId[0]": {
+			"Word[0]": 82,
+			"Word[1]": 0,
+			"Word[2]": 0,
+			"Word[3]": 0
+		}
+	},
+	"Component[83]": {
+		"Enabled[0]": true,
+		"Has Value[0]": true,
+		"Name[0]": "MS_TO_KPH",
+		"Value[0]": 3.5999999046325684
+	},
+	"Component[84]": {
+		"Enabled[0]": true,
+		"Name[0]": "Road",
+		"Position[0]": [
+			0.0,
+			0.05000000074505806,
+			0.0
+		],
+		"Rotation[0]": [
+			-0.0,
+			32.686641693115234,
+			0.0
+		],
+		"Scale[0]": [
+			1.5,
+			1.5,
+			1.5
+		]
+	},
+	"Component[85]": {
+		"ComponentFieldSublist[0]": {
+			"ComponentFieldSublist[0]": {
+				"Forward Handle[0]": [
+					14.287364959716797,
+					-1.4967598872317467e-05,
+					44.516632080078125
+				],
+				"Position[0]": [
+					-59.871910095214844,
+					2.385461129961186e-06,
+					-44.899200439453125
+				],
+				"Scale[0]": [
+					16.0,
+					16.0,
+					16.0
+				],
+				"Up[0]": [
+					0.0,
+					1.0,
+					0.0
+				]
+			},
+			"ComponentFieldSublist[10]": {
+				"Forward Handle[0]": [
+					-46.47673416137695,
+					0.0,
+					-12.526226043701172
+				],
+				"Position[0]": [
+					-15.827738761901855,
+					1.081678692571586e-05,
+					-108.05950927734375
+				],
+				"Scale[0]": [
+					16.0,
+					16.0,
+					16.0
+				],
+				"Up[0]": [
+					0.0,
+					1.0,
+					0.0
+				]
+			},
+			"ComponentFieldSublist[1]": {
+				"Forward Handle[0]": [
+					-38.34465026855469,
+					1.058955831467756e-06,
+					13.021574020385742
+				],
+				"Position[0]": [
+					-57.11213302612305,
+					8.882629458639713e-07,
+					55.329559326171875
+				],
+				"Scale[0]": [
+					16.0,
+					16.0,
+					16.0
+				],
+				"Up[0]": [
+					0.0,
+					1.0,
+					0.0
+				]
+			},
+			"ComponentFieldSublist[2]": {
+				"Forward Handle[0]": [
+					-22.487159729003906,
+					0.0,
+					-19.440393447875977
+				],
+				"Position[0]": [
+					-89.8267822265625,
+					1.245060616383853e-06,
+					-29.52770233154297
+				],
+				"Scale[0]": [
+					16.0,
+					16.0,
+					16.0
+				],
+				"Up[0]": [
+					0.0,
+					1.0,
+					0.0
+				]
+			},
+			"ComponentFieldSublist[3]": {
+				"Forward Handle[0]": [
+					-17.82831382751465,
+					-2.6530508421274135e-06,
+					23.9290714263916
+				],
+				"Position[0]": [
+					-142.59678649902344,
+					8.115239143371582,
+					-22.04998207092285
+				],
+				"Scale[0]": [
+					16.0,
+					16.0,
+					16.0
+				],
+				"Up[0]": [
+					0.3097008466720581,
+					0.9224118590354919,
+					0.2307421863079071
+				]
+			},
+			"ComponentFieldSublist[4]": {
+				"Forward Handle[0]": [
+					20.107725143432617,
+					0.0,
+					34.184391021728516
+				],
+				"Position[0]": [
+					-121.30376434326172,
+					0.0,
+					50.03532028198242
+				],
+				"Scale[0]": [
+					16.0,
+					16.0,
+					16.0
+				],
+				"Up[0]": [
+					0.0,
+					1.0,
+					0.0
+				]
+			},
+			"ComponentFieldSublist[5]": {
+				"Forward Handle[0]": [
+					36.189918518066406,
+					0.0,
+					21.563922882080078
+				],
+				"Position[0]": [
+					-46.96543502807617,
+					0.0,
+					100.87147521972656
+				],
+				"Scale[0]": [
+					16.0,
+					16.0,
+					16.0
+				],
+				"Up[0]": [
+					0.0,
+					1.0,
+					0.0
+				]
+			},
+			"ComponentFieldSublist[6]": {
+				"Forward Handle[0]": [
+					40.77323532104492,
+					7.976983397384174e-06,
+					-9.165684700012207
+				],
+				"Position[0]": [
+					19.53023910522461,
+					3.1310096346715e-06,
+					145.0168914794922
+				],
+				"Scale[0]": [
+					16.0,
+					16.0,
+					16.0
+				],
+				"Up[0]": [
+					0.0,
+					1.0,
+					0.0
+				]
+			},
+			"ComponentFieldSublist[7]": {
+				"Forward Handle[0]": [
+					9.051076889038086,
+					5.998317647026852e-06,
+					-17.187232971191406
+				],
+				"Position[0]": [
+					43.01333236694336,
+					7.786102287354879e-06,
+					71.37921905517578
+				],
+				"Scale[0]": [
+					16.0,
+					16.0,
+					16.0
+				],
+				"Up[0]": [
+					-8.426609632294912e-09,
+					1.0,
+					1.5188364343998728e-08
+				]
+			},
+			"ComponentFieldSublist[8]": {
+				"Forward Handle[0]": [
+					7.21485710144043,
+					8.46302373247454e-06,
+					-37.108638763427734
+				],
+				"Position[0]": [
+					100.60926818847656,
+					1.3146330275048967e-05,
+					26.20478057861328
+				],
+				"Scale[0]": [
+					16.0,
+					16.0,
+					16.0
+				],
+				"Up[0]": [
+					0.0,
+					1.0,
+					0.0
+				]
+			},
+			"ComponentFieldSublist[9]": {
+				"Forward Handle[0]": [
+					-21.58016586303711,
+					3.1300353384722257e-06,
+					-25.75358772277832
+				],
+				"Position[0]": [
+					57.5083122253418,
+					1.439892002963461e-05,
+					-31.707046508789063
+				],
+				"Scale[0]": [
+					16.0,
+					16.0,
+					16.0
+				],
+				"Up[0]": [
+					-2.0628904806585524e-08,
+					1.0,
+					-2.5479611309719985e-08
+				]
+			},
+			"Size[0]": 11
+		},
+		"ComponentFieldSublist[1]": {
+			"ComponentFieldSublist[0]": {
+				"Action Name[0]": "Update",
+				"ReferenceId[0]": {
+					"Word[0]": 87,
+					"Word[1]": 0,
+					"Word[2]": 0,
+					"Word[3]": 0
+				}
+			},
+			"Size[0]": 1
+		},
+		"Enabled[0]": true,
+		"Flags[0]": 1,
+		"Name[0]": "TransformCurve"
+	},
+	"Component[86]": {
+		"Enabled[0]": true,
+		"Name[0]": "Road Mesh",
+		"ReferenceId[0]": {
+			"Word[0]": 86,
+			"Word[1]": 0,
+			"Word[2]": 0,
+			"Word[3]": 0
+		},
+		"ReferenceId[1]": {
+			"Word[0]": 88,
+			"Word[1]": 0,
+			"Word[2]": 0,
+			"Word[3]": 0
+		},
+		"ReferenceId[2]": {
+			"Word[0]": 89,
+			"Word[1]": 0,
+			"Word[2]": 0,
+			"Word[3]": 0
+		},
+		"Segments Per Node[0]": 32,
+		"UV Scale[0]": [
+			0.10000000149011612,
+			0.10000000149011612
+		]
+	},
+	"Component[87]": {
+		"Cast Shadows[0]": true,
+		"ComponentFieldSublist[0]": {
+			"Boundary Offset[0]": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"Boundary Thickness[0]": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"Has Max On-Screen Size[0]": false,
+			"Min On-Screen Size[0]": 0.0,
+			"ReferenceId[0]": {
+				"Word[0]": 0,
+				"Word[1]": 0,
+				"Word[2]": 0,
+				"Word[3]": 0
+			}
+		},
+		"Enabled[0]": true,
+		"Geometry Type[0]": 0,
+		"Instanced[0]": true,
+		"Layer[0]": 0,
+		"Name[0]": "MeshRenderer",
+		"ReferenceId[0]": {
+			"Word[0]": 0,
+			"Word[1]": 0,
+			"Word[2]": 0,
+			"Word[3]": 0
+		},
+		"ReferenceId[1]": {
+			"Word[0]": -2903144731837458136,
+			"Word[1]": -3839699559733675471,
+			"Word[2]": 7170974476541857150,
+			"Word[3]": 7845508624925294528
+		},
+		"Static[0]": false
+	},
+	"Component[88]": {
+		"Enabled[0]": true,
+		"Is Static[0]": false,
+		"Is Trigger[0]": false,
+		"Layer[0]": 0,
+		"Name[0]": "MeshCollider",
+		"ReferenceId[0]": {
+			"Word[0]": 2626111615280,
+			"Word[1]": 0,
+			"Word[2]": 0,
+			"Word[3]": 0
+		},
+		"ReferenceId[1]": {
+			"Word[0]": 2989810793695328689,
+			"Word[1]": 480080919435403384,
+			"Word[2]": 8725481964135889756,
+			"Word[3]": 5676817386673487786
+		}
 	},
 	"Component[8]": {
 		"Enabled[0]": true,
@@ -1277,7 +2132,7 @@
 		]
 	},
 	"Node[0]": {
-		"Child Count[0]": 10,
+		"Child Count[0]": 12,
 		"Node[0]": {
 			"Child Count[0]": 2,
 			"Node[0]": {
@@ -1297,6 +2152,62 @@
 				"Type[0]": "Jimara::HDRILight"
 			},
 			"Type[0]": "Jimara::Component"
+		},
+		"Node[10]": {
+			"Child Count[0]": 1,
+			"Node[0]": {
+				"Child Count[0]": 2,
+				"Node[0]": {
+					"Child Count[0]": 0,
+					"Type[0]": "Jimara::UI::UIImage"
+				},
+				"Node[1]": {
+					"Child Count[0]": 1,
+					"Node[0]": {
+						"Child Count[0]": 1,
+						"Node[0]": {
+							"Child Count[0]": 3,
+							"Node[0]": {
+								"Child Count[0]": 0,
+								"Type[0]": "Jimara::Vector3InputFromRegistry"
+							},
+							"Node[1]": {
+								"Child Count[0]": 0,
+								"Type[0]": "Jimara::Vector3MagnitudeInput"
+							},
+							"Node[2]": {
+								"Child Count[0]": 0,
+								"Type[0]": "Jimara::FloatValueInput"
+							},
+							"Type[0]": "Jimara::FloatArithmeticInput"
+						},
+						"Type[0]": "JM_Racing::FloatInputToTextBox"
+					},
+					"Type[0]": "Jimara::UI::UIText"
+				},
+				"Type[0]": "Jimara::UI::UITransform"
+			},
+			"Type[0]": "Jimara::UI::Canvas"
+		},
+		"Node[11]": {
+			"Child Count[0]": 4,
+			"Node[0]": {
+				"Child Count[0]": 0,
+				"Type[0]": "JM_Racing::TransformCurve"
+			},
+			"Node[1]": {
+				"Child Count[0]": 0,
+				"Type[0]": "JM_Racing::RoadMesh"
+			},
+			"Node[2]": {
+				"Child Count[0]": 0,
+				"Type[0]": "Jimara::MeshRenderer"
+			},
+			"Node[3]": {
+				"Child Count[0]": 0,
+				"Type[0]": "Jimara::MeshCollider"
+			},
+			"Type[0]": "Jimara::Transform"
 		},
 		"Node[1]": {
 			"Child Count[0]": 2,
@@ -1363,6 +2274,82 @@
 			"Type[0]": "Jimara::Transform"
 		},
 		"Node[7]": {
+			"Child Count[0]": 6,
+			"Node[0]": {
+				"Child Count[0]": 2,
+				"Node[0]": {
+					"Child Count[0]": 0,
+					"Type[0]": "Jimara::MeshRenderer"
+				},
+				"Node[1]": {
+					"Child Count[0]": 0,
+					"Type[0]": "Jimara::BoxCollider"
+				},
+				"Type[0]": "Jimara::Transform"
+			},
+			"Node[1]": {
+				"Child Count[0]": 2,
+				"Node[0]": {
+					"Child Count[0]": 0,
+					"Type[0]": "Jimara::MeshRenderer"
+				},
+				"Node[1]": {
+					"Child Count[0]": 0,
+					"Type[0]": "Jimara::BoxCollider"
+				},
+				"Type[0]": "Jimara::Transform"
+			},
+			"Node[2]": {
+				"Child Count[0]": 2,
+				"Node[0]": {
+					"Child Count[0]": 0,
+					"Type[0]": "Jimara::MeshRenderer"
+				},
+				"Node[1]": {
+					"Child Count[0]": 0,
+					"Type[0]": "Jimara::BoxCollider"
+				},
+				"Type[0]": "Jimara::Transform"
+			},
+			"Node[3]": {
+				"Child Count[0]": 2,
+				"Node[0]": {
+					"Child Count[0]": 0,
+					"Type[0]": "Jimara::MeshRenderer"
+				},
+				"Node[1]": {
+					"Child Count[0]": 0,
+					"Type[0]": "Jimara::BoxCollider"
+				},
+				"Type[0]": "Jimara::Transform"
+			},
+			"Node[4]": {
+				"Child Count[0]": 2,
+				"Node[0]": {
+					"Child Count[0]": 0,
+					"Type[0]": "Jimara::MeshRenderer"
+				},
+				"Node[1]": {
+					"Child Count[0]": 0,
+					"Type[0]": "Jimara::BoxCollider"
+				},
+				"Type[0]": "Jimara::Transform"
+			},
+			"Node[5]": {
+				"Child Count[0]": 2,
+				"Node[0]": {
+					"Child Count[0]": 0,
+					"Type[0]": "Jimara::MeshRenderer"
+				},
+				"Node[1]": {
+					"Child Count[0]": 0,
+					"Type[0]": "Jimara::BoxCollider"
+				},
+				"Type[0]": "Jimara::Transform"
+			},
+			"Type[0]": "Jimara::Transform"
+		},
+		"Node[8]": {
 			"Child Count[0]": 5,
 			"Node[0]": {
 				"Child Count[0]": 1,
@@ -1406,7 +2393,7 @@
 			},
 			"Type[0]": "Jimara::Component"
 		},
-		"Node[8]": {
+		"Node[9]": {
 			"Child Count[0]": 4,
 			"Node[0]": {
 				"Child Count[0]": 2,
@@ -1498,46 +2485,10 @@
 			},
 			"Type[0]": "Jimara::Transform"
 		},
-		"Node[9]": {
-			"Child Count[0]": 1,
-			"Node[0]": {
-				"Child Count[0]": 2,
-				"Node[0]": {
-					"Child Count[0]": 0,
-					"Type[0]": "Jimara::UI::UIImage"
-				},
-				"Node[1]": {
-					"Child Count[0]": 1,
-					"Node[0]": {
-						"Child Count[0]": 1,
-						"Node[0]": {
-							"Child Count[0]": 3,
-							"Node[0]": {
-								"Child Count[0]": 0,
-								"Type[0]": "Jimara::Vector3InputFromRegistry"
-							},
-							"Node[1]": {
-								"Child Count[0]": 0,
-								"Type[0]": "Jimara::Vector3MagnitudeInput"
-							},
-							"Node[2]": {
-								"Child Count[0]": 0,
-								"Type[0]": "Jimara::FloatValueInput"
-							},
-							"Type[0]": "Jimara::FloatArithmeticInput"
-						},
-						"Type[0]": "JM_Racing::FloatInputToTextBox"
-					},
-					"Type[0]": "Jimara::UI::UIText"
-				},
-				"Type[0]": "Jimara::UI::UITransform"
-			},
-			"Type[0]": "Jimara::UI::Canvas"
-		},
 		"Type[0]": "Jimara::Component"
 	},
 	"Resources[0]": {
-		"Count[0]": 12,
+		"Count[0]": 14,
 		"ResourceId[0]": {
 			"Word[0]": -2285089232362018794,
 			"Word[1]": 1887678755197004542,
@@ -1556,6 +2507,18 @@
 			"Word[2]": 3345102817990156442,
 			"Word[3]": -5773611888151218624
 		},
+		"ResourceId[12]": {
+			"Word[0]": -2903144731837458136,
+			"Word[1]": -3839699559733675471,
+			"Word[2]": 7170974476541857150,
+			"Word[3]": 7845508624925294528
+		},
+		"ResourceId[13]": {
+			"Word[0]": 2626111615280,
+			"Word[1]": 0,
+			"Word[2]": 0,
+			"Word[3]": 0
+		},
 		"ResourceId[1]": {
 			"Word[0]": 1140326477509608018,
 			"Word[1]": -4451717979474977222,
@@ -1563,10 +2526,10 @@
 			"Word[3]": -51028504134101602
 		},
 		"ResourceId[2]": {
-			"Word[0]": -2903144731837458136,
-			"Word[1]": -3839699559733675471,
-			"Word[2]": 7170974476541857150,
-			"Word[3]": 7845508624925294528
+			"Word[0]": 6986105324400754805,
+			"Word[1]": 4265433426219780471,
+			"Word[2]": 6824002144080595597,
+			"Word[3]": 6019181376679899339
 		},
 		"ResourceId[3]": {
 			"Word[0]": 2989810793695328689,
