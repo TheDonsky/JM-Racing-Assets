@@ -659,7 +659,7 @@
 		"Is Static[0]": false,
 		"Is Trigger[0]": true,
 		"Lateral Stiffness Saturation Load[0]": 4.0,
-		"Lateral Stiffness[0]": 2.0,
+		"Lateral Stiffness[0]": 1.5,
 		"Layer[0]": 0,
 		"LongitudinalStiffness[0]": 0.800000011920929,
 		"Mass[0]": 25.0,
@@ -678,7 +678,7 @@
 			-0.03999999910593033,
 			0.0
 		],
-		"Suspension Strength[0]": 16000.0,
+		"Suspension Strength[0]": 12000.0,
 		"Width[0]": 0.25
 	},
 	"Component[36]": {
@@ -899,7 +899,7 @@
 		"Is Static[0]": false,
 		"Is Trigger[0]": true,
 		"Lateral Stiffness Saturation Load[0]": 4.0,
-		"Lateral Stiffness[0]": 2.0,
+		"Lateral Stiffness[0]": 1.5,
 		"Layer[0]": 0,
 		"LongitudinalStiffness[0]": 0.800000011920929,
 		"Mass[0]": 25.0,
@@ -918,7 +918,7 @@
 			-0.03999999910593033,
 			0.0
 		],
-		"Suspension Strength[0]": 16000.0,
+		"Suspension Strength[0]": 12000.0,
 		"Width[0]": 0.25
 	},
 	"Component[45]": {
@@ -1117,7 +1117,7 @@
 		"Is Static[0]": false,
 		"Is Trigger[0]": true,
 		"Lateral Stiffness Saturation Load[0]": 4.0,
-		"Lateral Stiffness[0]": 2.0,
+		"Lateral Stiffness[0]": 1.5,
 		"Layer[0]": 0,
 		"LongitudinalStiffness[0]": 0.800000011920929,
 		"Mass[0]": 25.0,
@@ -1136,7 +1136,7 @@
 			-0.03999999910593033,
 			0.0
 		],
-		"Suspension Strength[0]": 24000.0,
+		"Suspension Strength[0]": 16000.0,
 		"Width[0]": 0.25
 	},
 	"Component[54]": {
@@ -1357,7 +1357,7 @@
 		"Is Static[0]": false,
 		"Is Trigger[0]": true,
 		"Lateral Stiffness Saturation Load[0]": 4.0,
-		"Lateral Stiffness[0]": 2.0,
+		"Lateral Stiffness[0]": 1.5,
 		"Layer[0]": 0,
 		"LongitudinalStiffness[0]": 0.800000011920929,
 		"Mass[0]": 25.0,
@@ -1376,7 +1376,7 @@
 			-0.03999999910593033,
 			0.0
 		],
-		"Suspension Strength[0]": 24000.0,
+		"Suspension Strength[0]": 16000.0,
 		"Width[0]": 0.25
 	},
 	"Component[63]": {
@@ -1617,7 +1617,7 @@
 					"Flags[0]": 1,
 					"NextHandle[0]": -0.07762724161148071,
 					"PrevHandle[0]": 0.04433637857437134,
-					"Value[0]": 0.15000000596046448
+					"Value[0]": 0.20000000298023224
 				},
 				"Time[0]": 32.0
 			},
@@ -1625,7 +1625,7 @@
 				"ComponentFieldSublist[0]": {
 					"Flags[0]": 0,
 					"NextHandle[0]": -0.019917605444788933,
-					"Value[0]": 0.03500000014901161
+					"Value[0]": 0.05000000074505806
 				},
 				"Time[0]": 73.49102020263672
 			},
@@ -1633,7 +1633,7 @@
 				"ComponentFieldSublist[0]": {
 					"Flags[0]": 0,
 					"NextHandle[0]": 0.0,
-					"Value[0]": 0.0020000000949949026
+					"Value[0]": 0.004999999888241291
 				},
 				"Time[0]": 128.0
 			},
@@ -1908,6 +1908,14 @@
 	},
 	"Component[86]": {
 		"Enabled[0]": true,
+		"Key Type[0]": 1,
+		"Key[0]": "PlayerCar_WheelInput",
+		"Name[0]": "RegistryEntry",
+		"Registry Type[0]": 3,
+		"Stored Object[0]": 0
+	},
+	"Component[87]": {
+		"Enabled[0]": true,
 		"Name[0]": "Car_CameraTarget",
 		"Position[0]": [
 			1.5495916727559234e-07,
@@ -1925,7 +1933,7 @@
 			1.0
 		]
 	},
-	"Component[87]": {
+	"Component[88]": {
 		"Enabled[0]": true,
 		"InputMode[0]": 0,
 		"Name[0]": "CameraTargetPosition",
@@ -1937,7 +1945,7 @@
 			"Word[3]": 0
 		}
 	},
-	"Component[88]": {
+	"Component[89]": {
 		"Enabled[0]": true,
 		"Has Value[0]": true,
 		"Name[0]": "CameraTargetOffset",
@@ -1946,23 +1954,6 @@
 			1.0,
 			0.0
 		]
-	},
-	"Component[89]": {
-		"Enabled[0]": true,
-		"Name[0]": "CameraTarget",
-		"Operator[0]": 0,
-		"ReferenceId[0]": {
-			"Word[0]": 88,
-			"Word[1]": 0,
-			"Word[2]": 0,
-			"Word[3]": 0
-		},
-		"ReferenceId[1]": {
-			"Word[0]": 89,
-			"Word[1]": 0,
-			"Word[2]": 0,
-			"Word[3]": 0
-		}
 	},
 	"Component[8]": {
 		"Enabled[0]": true,
@@ -1985,13 +1976,30 @@
 	},
 	"Component[90]": {
 		"Enabled[0]": true,
+		"Name[0]": "CameraTarget",
+		"Operator[0]": 0,
+		"ReferenceId[0]": {
+			"Word[0]": 89,
+			"Word[1]": 0,
+			"Word[2]": 0,
+			"Word[3]": 0
+		},
+		"ReferenceId[1]": {
+			"Word[0]": 90,
+			"Word[1]": 0,
+			"Word[2]": 0,
+			"Word[3]": 0
+		}
+	},
+	"Component[91]": {
+		"Enabled[0]": true,
 		"Key Type[0]": 1,
 		"Key[0]": "PlayerCar_CameraTarget",
 		"Name[0]": "RegistryEntry",
 		"Registry Type[0]": 3,
 		"Stored Object[0]": 0
 	},
-	"Component[91]": {
+	"Component[92]": {
 		"Enabled[0]": true,
 		"InputMode[0]": 0,
 		"Name[0]": "Car_Velocity",
@@ -2003,10 +2011,30 @@
 			"Word[3]": 0
 		}
 	},
-	"Component[92]": {
+	"Component[93]": {
 		"Enabled[0]": true,
 		"Key Type[0]": 1,
 		"Key[0]": "PlayerCar_Velocity",
+		"Name[0]": "RegistryEntry",
+		"Registry Type[0]": 3,
+		"Stored Object[0]": 0
+	},
+	"Component[94]": {
+		"Enabled[0]": true,
+		"InputMode[0]": 1,
+		"Name[0]": "Car_AngularVelocity",
+		"No Input If Disabled[0]": 3,
+		"ReferenceId[0]": {
+			"Word[0]": 25,
+			"Word[1]": 0,
+			"Word[2]": 0,
+			"Word[3]": 0
+		}
+	},
+	"Component[95]": {
+		"Enabled[0]": true,
+		"Key Type[0]": 1,
+		"Key[0]": "PlayerCar_AngularVelocity",
 		"Name[0]": "RegistryEntry",
 		"Registry Type[0]": 3,
 		"Stored Object[0]": 0
@@ -2053,7 +2081,7 @@
 		"Static[0]": false
 	},
 	"Node[0]": {
-		"Child Count[0]": 6,
+		"Child Count[0]": 7,
 		"Node[0]": {
 			"Child Count[0]": 11,
 			"Node[0]": {
@@ -2369,7 +2397,7 @@
 				"Type[0]": "Jimara::FloatArithmeticInput"
 			},
 			"Node[2]": {
-				"Child Count[0]": 3,
+				"Child Count[0]": 4,
 				"Node[0]": {
 					"Child Count[0]": 0,
 					"Type[0]": "Jimara::OS::AxisInput"
@@ -2389,6 +2417,10 @@
 				"Node[2]": {
 					"Child Count[0]": 0,
 					"Type[0]": "Jimara::DelayedFloatInput"
+				},
+				"Node[3]": {
+					"Child Count[0]": 0,
+					"Type[0]": "Jimara::RegistryEntry"
 				},
 				"Type[0]": "Jimara::FloatArithmeticInput"
 			},
@@ -2415,6 +2447,14 @@
 			"Type[0]": "Jimara::Transform"
 		},
 		"Node[5]": {
+			"Child Count[0]": 1,
+			"Node[0]": {
+				"Child Count[0]": 0,
+				"Type[0]": "Jimara::RegistryEntry"
+			},
+			"Type[0]": "Jimara::RigidbodyFieldInput"
+		},
+		"Node[6]": {
 			"Child Count[0]": 1,
 			"Node[0]": {
 				"Child Count[0]": 0,

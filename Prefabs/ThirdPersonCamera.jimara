@@ -37,13 +37,13 @@
 			"Word[3]": 0
 		},
 		"ReferenceId[1]": {
-			"Word[0]": 22,
+			"Word[0]": 21,
 			"Word[1]": 0,
 			"Word[2]": 0,
 			"Word[3]": 0
 		},
 		"ReferenceId[2]": {
-			"Word[0]": 20,
+			"Word[0]": 19,
 			"Word[1]": 0,
 			"Word[2]": 0,
 			"Word[3]": 0
@@ -83,7 +83,7 @@
 		"Enabled[0]": true,
 		"Has Value[0]": true,
 		"Name[0]": "BaseTargetDistance",
-		"Value[0]": 5.0
+		"Value[0]": 4.0
 	},
 	"Component[15]": {
 		"Enabled[0]": true,
@@ -96,7 +96,7 @@
 			"Word[3]": 0
 		},
 		"ReferenceId[1]": {
-			"Word[0]": 18,
+			"Word[0]": 28,
 			"Word[1]": 0,
 			"Word[2]": 0,
 			"Word[3]": 0
@@ -106,19 +106,9 @@
 		"Enabled[0]": true,
 		"Has Value[0]": true,
 		"Name[0]": "VelocityDistanceScaler",
-		"Value[0]": 0.20000000298023224
+		"Value[0]": 0.25
 	},
 	"Component[17]": {
-		"Enabled[0]": true,
-		"Name[0]": "CarVelocity",
-		"ReferenceId[0]": {
-			"Word[0]": 23,
-			"Word[1]": 0,
-			"Word[2]": 0,
-			"Word[3]": 0
-		}
-	},
-	"Component[18]": {
 		"Enabled[0]": true,
 		"InputMode[0]": 6,
 		"Name[0]": "CameraForward",
@@ -130,22 +120,32 @@
 			"Word[3]": 0
 		}
 	},
-	"Component[19]": {
+	"Component[18]": {
 		"Enabled[0]": true,
 		"Name[0]": "CameraBackward",
 		"Operator[0]": 1,
 		"ReferenceId[0]": {
-			"Word[0]": 21,
+			"Word[0]": 20,
 			"Word[1]": 0,
 			"Word[2]": 0,
 			"Word[3]": 0
 		},
 		"ReferenceId[1]": {
-			"Word[0]": 19,
+			"Word[0]": 18,
 			"Word[1]": 0,
 			"Word[2]": 0,
 			"Word[3]": 0
 		}
+	},
+	"Component[19]": {
+		"Enabled[0]": true,
+		"Has Value[0]": true,
+		"Name[0]": "Zero",
+		"Value[0]": [
+			0.0,
+			0.0,
+			0.0
+		]
 	},
 	"Component[1]": {
 		"Clear color[0]": [
@@ -178,41 +178,122 @@
 	},
 	"Component[20]": {
 		"Enabled[0]": true,
-		"Has Value[0]": true,
-		"Name[0]": "Zero",
-		"Value[0]": [
-			0.0,
-			0.0,
-			0.0
-		]
-	},
-	"Component[21]": {
-		"Enabled[0]": true,
 		"Key Type[0]": 1,
 		"Key[0]": "PlayerCar_CameraTarget",
 		"Name[0]": "PlayerCar_CameraTarget",
 		"Registry Type[0]": 3
 	},
+	"Component[21]": {
+		"Enabled[0]": true,
+		"Name[0]": "PlayerCar_LookAheadTarget",
+		"Operator[0]": 0,
+		"ReferenceId[0]": {
+			"Word[0]": 21,
+			"Word[1]": 0,
+			"Word[2]": 0,
+			"Word[3]": 0
+		},
+		"ReferenceId[1]": {
+			"Word[0]": 23,
+			"Word[1]": 0,
+			"Word[2]": 0,
+			"Word[3]": 0
+		}
+	},
 	"Component[22]": {
+		"Enabled[0]": true,
+		"Name[0]": "LookAheadTarget_ForwardOffset",
+		"Operator[0]": 2,
+		"ReferenceId[0]": {
+			"Word[0]": 32,
+			"Word[1]": 0,
+			"Word[2]": 0,
+			"Word[3]": 0
+		},
+		"ReferenceId[1]": {
+			"Word[0]": 24,
+			"Word[1]": 0,
+			"Word[2]": 0,
+			"Word[3]": 0
+		}
+	},
+	"Component[23]": {
+		"Enabled[0]": true,
+		"Has Value[0]": true,
+		"Name[0]": "LookAheadPerFlatVelocity",
+		"Value[0]": [
+			0.05000000074505806,
+			0.05000000074505806,
+			0.05000000074505806
+		]
+	},
+	"Component[24]": {
 		"Enabled[0]": true,
 		"Key Type[0]": 1,
 		"Key[0]": "PlayerCar_Velocity",
 		"Name[0]": "PlayerCar_Velocity",
 		"Registry Type[0]": 3
 	},
-	"Component[23]": {
+	"Component[25]": {
+		"Axis[0]": 0,
 		"Enabled[0]": true,
-		"Key Type[0]": 1,
-		"Key[0]": "MainCamera",
-		"Name[0]": "RegistryEntry_MainCamera",
+		"Name[0]": "PlayerCar_Velocity.x",
 		"ReferenceId[0]": {
-			"Word[0]": 2,
+			"Word[0]": 25,
+			"Word[1]": 0,
+			"Word[2]": 0,
+			"Word[3]": 0
+		}
+	},
+	"Component[26]": {
+		"Axis[0]": 2,
+		"Enabled[0]": true,
+		"Name[0]": "PlayerCar_Velocity.z",
+		"ReferenceId[0]": {
+			"Word[0]": 25,
+			"Word[1]": 0,
+			"Word[2]": 0,
+			"Word[3]": 0
+		}
+	},
+	"Component[27]": {
+		"Enabled[0]": true,
+		"Name[0]": "PlayerCar_Speed",
+		"ReferenceId[0]": {
+			"Word[0]": 25,
+			"Word[1]": 0,
+			"Word[2]": 0,
+			"Word[3]": 0
+		}
+	},
+	"Component[28]": {
+		"Enabled[0]": true,
+		"Name[0]": "PlayerCar_Speed3",
+		"ReferenceId[0]": {
+			"Word[0]": 28,
 			"Word[1]": 0,
 			"Word[2]": 0,
 			"Word[3]": 0
 		},
-		"Registry Type[0]": 3,
-		"Stored Object[0]": 2
+		"ReferenceId[1]": {
+			"Word[0]": 28,
+			"Word[1]": 0,
+			"Word[2]": 0,
+			"Word[3]": 0
+		},
+		"ReferenceId[2]": {
+			"Word[0]": 28,
+			"Word[1]": 0,
+			"Word[2]": 0,
+			"Word[3]": 0
+		}
+	},
+	"Component[29]": {
+		"Enabled[0]": true,
+		"Key Type[0]": 1,
+		"Key[0]": "PlayerCar_AngularVelocity",
+		"Name[0]": "PlayerCar_AngularVelocity",
+		"Registry Type[0]": 3
 	},
 	"Component[2]": {
 		"ComponentFieldSublist[0]": {
@@ -299,6 +380,96 @@
 			"Word[3]": 0
 		}
 	},
+	"Component[30]": {
+		"Axis[0]": 1,
+		"Enabled[0]": true,
+		"Name[0]": "PlayerCar_AngularVelocity.y",
+		"ReferenceId[0]": {
+			"Word[0]": 30,
+			"Word[1]": 0,
+			"Word[2]": 0,
+			"Word[3]": 0
+		}
+	},
+	"Component[31]": {
+		"Enabled[0]": true,
+		"Name[0]": "PlayerCar_FlatVelocity",
+		"ReferenceId[0]": {
+			"Word[0]": 26,
+			"Word[1]": 0,
+			"Word[2]": 0,
+			"Word[3]": 0
+		},
+		"ReferenceId[1]": {
+			"Word[0]": 0,
+			"Word[1]": 0,
+			"Word[2]": 0,
+			"Word[3]": 0
+		},
+		"ReferenceId[2]": {
+			"Word[0]": 27,
+			"Word[1]": 0,
+			"Word[2]": 0,
+			"Word[3]": 0
+		}
+	},
+	"Component[32]": {
+		"Enabled[0]": true,
+		"Key Type[0]": 1,
+		"Key[0]": "PlayerCar_WheelInput",
+		"Name[0]": "PlayerCar_WheelInput",
+		"Registry Type[0]": 3
+	},
+	"Component[33]": {
+		"Enabled[0]": true,
+		"Name[0]": "PlayerCar_Right",
+		"ReferenceId[0]": {
+			"Word[0]": 35,
+			"Word[1]": 0,
+			"Word[2]": 0,
+			"Word[3]": 0
+		}
+	},
+	"Component[34]": {
+		"Enabled[0]": true,
+		"Name[0]": "UpCrossVelovity",
+		"ReferenceId[0]": {
+			"Word[0]": 36,
+			"Word[1]": 0,
+			"Word[2]": 0,
+			"Word[3]": 0
+		},
+		"ReferenceId[1]": {
+			"Word[0]": 32,
+			"Word[1]": 0,
+			"Word[2]": 0,
+			"Word[3]": 0
+		}
+	},
+	"Component[35]": {
+		"Enabled[0]": true,
+		"Has Value[0]": true,
+		"Name[0]": "Up",
+		"Value[0]": [
+			0.0,
+			1.0,
+			0.0
+		]
+	},
+	"Component[36]": {
+		"Enabled[0]": true,
+		"Key Type[0]": 1,
+		"Key[0]": "MainCamera",
+		"Name[0]": "RegistryEntry_MainCamera",
+		"ReferenceId[0]": {
+			"Word[0]": 2,
+			"Word[1]": 0,
+			"Word[2]": 0,
+			"Word[3]": 0
+		},
+		"Registry Type[0]": 3,
+		"Stored Object[0]": 2
+	},
 	"Component[3]": {
 		"Enabled[0]": true,
 		"Input Override Deadzone[0]": 0.10000000149011612,
@@ -308,23 +479,31 @@
 		"Override Blend Duration[0]": 1.0,
 		"Override Duration[0]": 1.0,
 		"ReferenceId[0]": {
-			"Word[0]": 23,
+			"Word[0]": 32,
 			"Word[1]": 0,
 			"Word[2]": 0,
 			"Word[3]": 0
 		},
 		"ReferenceId[1]": {
-			"Word[0]": 12,
+			"Word[0]": 31,
 			"Word[1]": 0,
 			"Word[2]": 0,
 			"Word[3]": 0
 		},
 		"ReferenceId[2]": {
+			"Word[0]": 12,
+			"Word[1]": 0,
+			"Word[2]": 0,
+			"Word[3]": 0
+		},
+		"ReferenceId[3]": {
 			"Word[0]": 5,
 			"Word[1]": 0,
 			"Word[2]": 0,
 			"Word[3]": 0
 		},
+		"Wheel Input Damping[0]": 1.0,
+		"Wheel Input Scale[0]": 1.0,
 		"Yaw Change Speed[0]": 0.25
 	},
 	"Component[4]": {
@@ -414,16 +593,72 @@
 		"Vertical[0]": 2
 	},
 	"Node[0]": {
-		"Child Count[0]": 12,
+		"Child Count[0]": 19,
 		"Node[0]": {
 			"Child Count[0]": 0,
 			"Type[0]": "Jimara::Camera"
 		},
 		"Node[10]": {
-			"Child Count[0]": 0,
-			"Type[0]": "Jimara::Vector3InputFromRegistry"
+			"Child Count[0]": 2,
+			"Node[0]": {
+				"Child Count[0]": 0,
+				"Type[0]": "Jimara::Vector3ArithmeticInput"
+			},
+			"Node[1]": {
+				"Child Count[0]": 0,
+				"Type[0]": "Jimara::Vector3ValueInput"
+			},
+			"Type[0]": "Jimara::Vector3ArithmeticInput"
 		},
 		"Node[11]": {
+			"Child Count[0]": 2,
+			"Node[0]": {
+				"Child Count[0]": 0,
+				"Type[0]": "Jimara::Vector3SplitInput"
+			},
+			"Node[1]": {
+				"Child Count[0]": 0,
+				"Type[0]": "Jimara::Vector3SplitInput"
+			},
+			"Type[0]": "Jimara::Vector3InputFromRegistry"
+		},
+		"Node[12]": {
+			"Child Count[0]": 0,
+			"Type[0]": "Jimara::Vector3MagnitudeInput"
+		},
+		"Node[13]": {
+			"Child Count[0]": 0,
+			"Type[0]": "Jimara::Vector3CombineInput"
+		},
+		"Node[14]": {
+			"Child Count[0]": 1,
+			"Node[0]": {
+				"Child Count[0]": 0,
+				"Type[0]": "Jimara::Vector3SplitInput"
+			},
+			"Type[0]": "Jimara::Vector3InputFromRegistry"
+		},
+		"Node[15]": {
+			"Child Count[0]": 0,
+			"Type[0]": "Jimara::Vector3CombineInput"
+		},
+		"Node[16]": {
+			"Child Count[0]": 0,
+			"Type[0]": "Jimara::FloatInputFromRegistry"
+		},
+		"Node[17]": {
+			"Child Count[0]": 2,
+			"Node[0]": {
+				"Child Count[0]": 0,
+				"Type[0]": "Jimara::Vector3CrossInput"
+			},
+			"Node[1]": {
+				"Child Count[0]": 0,
+				"Type[0]": "Jimara::Vector3ValueInput"
+			},
+			"Type[0]": "Jimara::Vector3NormalizeInput"
+		},
+		"Node[18]": {
 			"Child Count[0]": 0,
 			"Type[0]": "Jimara::RegistryEntry"
 		},
@@ -478,14 +713,10 @@
 				"Type[0]": "Jimara::FloatValueInput"
 			},
 			"Node[1]": {
-				"Child Count[0]": 2,
+				"Child Count[0]": 1,
 				"Node[0]": {
 					"Child Count[0]": 0,
 					"Type[0]": "Jimara::FloatValueInput"
-				},
-				"Node[1]": {
-					"Child Count[0]": 0,
-					"Type[0]": "Jimara::Vector3MagnitudeInput"
 				},
 				"Type[0]": "Jimara::FloatArithmeticInput"
 			},
